@@ -1,0 +1,13 @@
+# The languages of the FileTransfer pages. The app opens
+# /filetransfer/<folder>/privacy/ by its own language code, so keep the folders.
+- { code: en, folder: "", name: English }
+- { code: de, folder: de/, name: Deutsch }
+- { code: es, folder: es/, name: Español }
+- { code: fr, folder: fr/, name: Français }
+- { code: it, folder: it/, name: Italiano }
+- { code: pt-BR, folder: pt-br/, name: Português (Brasil) }
+- { code: ru, folder: ru/, name: Русский }
+- { code: ja, folder: ja/, name: 日本語 }
+- { code: ko, folder: ko/, name: 한국어 }
+- { code: zh-Hans, folder: zh-hans/, name: 简体中文 }
+- { code: ar, folder: ar/, name: العربية }

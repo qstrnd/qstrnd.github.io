@@ -108,6 +108,7 @@ pwa:
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.
     deny_paths:
+      - "/filetransfer" # The app opens these pages, so they must be current.
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
@@ -118,6 +119,16 @@ baseurl: ""
 # Jekyll plugins
 plugins:
   - jekyll-redirect-from
+
+# FileTransfer, the app under "My Apps". An empty value leaves its part out.
+filetransfer:
+  # The App Store page. Until it's set, the page says "Coming soon".
+  app_store_url:
+  # The public TestFlight link, once Apple has approved a build for it.
+  beta_url:
+  # Street, postal code and town for the legal notice (Impressum, § 5 DDG) and
+  # the privacy policy.
+  postal_address:
 
 # ------------ The following options are not recommended to be modified ------------------
 

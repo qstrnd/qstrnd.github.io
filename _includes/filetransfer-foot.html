@@ -1,0 +1,5 @@
+<footer>
+  <p><a href="{{ home }}">FileTransfer</a><a href="{{ home }}privacy/">{{ page.t.privacy | default: page.title }}</a><a href="/" lang="en">{{ site.title }}</a></p>
+  {% if site.filetransfer.postal_address %}<address id="legal"><strong>{{ page.legal }}</strong><br>Andrei Iakovlev<br>{{ site.filetransfer.postal_address }}<br><a href="mailto:{{ site.social.email }}">{{ site.social.email }}</a></address>{% endif %}
+  <p class="small" lang="en" dir="ltr">Apple, iPhone, iPad, Mac and App Store are trademarks of Apple Inc. Android is a trademark of Google LLC. Windows is a trademark of Microsoft.</p>
+</footer>
