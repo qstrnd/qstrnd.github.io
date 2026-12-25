@@ -1,0 +1,19 @@
+{%- assign rest = '' -%}{%- if page.layout == 'filetransfer-privacy' -%}{%- assign rest = 'privacy/' -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}"{% if page.lang == 'ar' %} dir="rtl"{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{ page.page_title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% for l in site.data.filetransfer_languages %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ '/filetransfer/' | absolute_url }}{{ l.folder }}{{ rest }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ '/filetransfer/' | absolute_url }}{{ rest }}">
+<meta property="og:title" content="{{ page.page_title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:image" content="{{ '/assets/filetransfer/share.jpg' | absolute_url }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/filetransfer/icon.webp">
+<link rel="stylesheet" href="/assets/filetransfer/style.css">
+</head>

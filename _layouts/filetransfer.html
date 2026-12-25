@@ -1,0 +1,45 @@
+---
+---
+{% include filetransfer-head.html %}
+{%- assign t = page.t -%}{%- assign s = page.story -%}{%- assign app = site.filetransfer -%}
+<body>
+<header class="hero">
+  {% include filetransfer-bar.html %}
+  <div class="wide-row">
+    <div class="intro">
+      <h1>{{ t.h1 }}</h1>
+      <p class="lead">{{ t.lead }}</p>
+      <p class="get">
+        {% if app.app_store_url %}<a class="button" href="{{ app.app_store_url }}">{{ t.store }}</a>{% else %}<strong>{{ t.soon }}</strong>{% endif %}
+        {% if app.beta_url %}<a class="button{% if app.app_store_url %} quiet{% endif %}" href="{{ app.beta_url }}">{{ t.beta }}</a>{% endif %}
+      </p>
+      <p class="needs">{{ t.needs }}</p>
+    </div>
+    <div class="show">
+      <div id="story" role="img"></div>
+      <noscript><img class="still" src="/assets/filetransfer/shots/receivedPhotos.{{ page.lang }}.webp" alt="" width="250"></noscript>
+      <div class="steps">
+        <div id="chapters">{% for c in s.chapters %}<button type="button" aria-label="{{ c.title }}"><i></i></button>{% endfor %}</div>
+        <button type="button" id="story-toggle" aria-label="{{ t.pause }}" data-play="{{ t.play }}" data-pause="{{ t.pause }}"><i></i></button>
+      </div>
+      <div id="captions">{% for c in s.chapters %}<div{% if forloop.first %} class="now"{% endif %} data-picture="{{ c.picture }}"><h2>{{ c.title }}</h2><p>{{ c.text }}</p></div>{% endfor %}</div>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path class="far" d="M0 120C400 10 800 210 1200 70V220H0z"/><path class="near" d="M0 170C400 90 800 240 1200 140V220H0z"/></svg>
+</header>
+<main>
+{% for b in t.bands %}<section class="band {{ b.shot }}"><div class="wide-row">
+  <div><h2>{{ b.title }}</h2><p>{{ b.text }}</p></div>
+  <div class="device"><img src="/assets/filetransfer/shots/{{ b.shot }}.{{ page.lang }}.webp" width="560" height="1217" alt="{{ b.alt }}" loading="lazy"></div>
+</div></section>
+{% endfor %}
+<section class="plain"><div class="facts">{% for f in t.facts %}<div><h2>{{ f.title }}</h2><p>{{ f.text }}</p></div>{% endfor %}</div></section>
+<section class="night"><div class="wide-row">
+  <div><h2>{{ t.private_title }}</h2><p>{{ t.private_text }}</p><p><a class="button quiet" href="{{ home }}privacy/">{{ t.privacy }}</a></p></div>
+  <div id="feedback"><h2>{{ t.feedback_title }}</h2><p>{{ t.feedback_text }}</p><p><a class="button" href="mailto:{{ site.social.email }}?subject=FileTransfer">{{ t.email }}</a></p></div>
+</div></section>
+</main>
+{% include filetransfer-foot.html %}
+<script type="application/json" id="story-text">{{ s.names | jsonify }}</script>
+<script src="/assets/filetransfer/story.js"></script>
+</body></html>

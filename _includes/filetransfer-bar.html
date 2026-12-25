@@ -1,0 +1,8 @@
+{%- assign home = '/filetransfer/' -%}{%- for l in site.data.filetransfer_languages -%}{%- if l.code == page.lang -%}{%- assign home = '/filetransfer/' | append: l.folder -%}{%- assign language = l.name -%}{%- endif -%}{%- endfor -%}
+<nav class="bar">
+  <a class="brand" href="{{ home }}"><img src="/assets/filetransfer/icon.webp" width="36" height="36" alt="">FileTransfer</a>
+  <a class="back" href="/" lang="en">{{ site.title }}</a>
+  <details class="languages"><summary><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.300"/><ellipse cx="8" cy="8" rx="2.700" ry="6.300"/><path d="M2 8h12"/></svg>{{ language }}</summary>
+    <ul>{% for l in site.data.filetransfer_languages %}<li><a href="/filetransfer/{{ l.folder }}{{ rest }}" lang="{{ l.code }}" hreflang="{{ l.code }}"{% if l.code == page.lang %} aria-current="page"{% endif %}>{{ l.name }}</a></li>{% endfor %}</ul>
+  </details>
+</nav>
