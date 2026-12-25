@@ -8,8 +8,8 @@ description: "Quais dados o app FileTransfer usa, quem os recebe e quais são os
 legal: "Aviso legal"
 updated: "Em vigor desde 25 de dezembro de 2026"
 ---
-> - O que você envia vai direto de um dispositivo para o outro. Eu nunca recebo.
-> - Não há conta, nem análise de uso, nem servidor meu.
+> - O que você envia vai direto de um dispositivo para o outro. O desenvolvedor nunca recebe.
+> - Não há conta, nem análise de uso, nem servidor do desenvolvedor.
 > - No iPhone e no iPad, o Google mostra um pequeno anúncio e recebe dados para isso. Você pode remover os anúncios para sempre. O app para Mac não tem anúncios.
 
 ## Quem é o responsável
@@ -18,7 +18,7 @@ updated: "Em vigor desde 25 de dezembro de 2026"
 
 ## O que fica nos seus dispositivos
 
-O app guarda isto apenas no seu dispositivo, e eu não consigo ver:
+O app guarda isto apenas no seu dispositivo, e o desenvolvedor não consegue ver:
 
 - seu emoji e seu nome
 - seu histórico com arquivos e textos: 1 mês por padrão, ou 1 semana, para sempre ou desativado
@@ -29,7 +29,7 @@ Ao apagar o app, esses dados são apagados. Uma chave aleatória do dispositivo 
 
 ## O que outros dispositivos veem
 
-Enquanto o app está aberto, dispositivos próximos veem seu emoji e seu nome. Um dispositivo conectado recebe o que você envia e fica com isso; não posso recuperar. As transferências entre dois apps são criptografadas.
+Enquanto o app está aberto, dispositivos próximos veem seu emoji e seu nome. Um dispositivo conectado recebe o que você envia e fica com isso; não é possível recuperar. As transferências entre dois apps são criptografadas.
 
 Se você ativar o acesso pelo navegador, outras pessoas na sua rede Wi-Fi podem participar com o seu código. Essa conexão **não é criptografada**: use só em redes confiáveis. O app mostra o tipo de navegador e o nome do dispositivo do visitante. A página usa um cookie, necessário para manter a conexão, até o navegador ser fechado.
 
@@ -56,11 +56,11 @@ Mais do Google: [como ele usa dados de apps](https://policies.google.com/technol
 
 ## App Store e TestFlight
 
-A Apple cuida dos downloads e das compras. Vejo números de vendas, mas não nomes nem dados de pagamento. Se você compartilhar análises com desenvolvedores ou testar o app no TestFlight, a Apple me envia relatórios de falhas, números de uso e os comentários que você escrever. Uso isso só para melhorar o app. Veja a [política de privacidade da Apple](https://www.apple.com/legal/privacy/).
+A Apple cuida dos downloads e das compras. O desenvolvedor vê números de vendas, mas não nomes nem dados de pagamento. Se você compartilhar análises com desenvolvedores ou testar o app no TestFlight, a Apple envia ao desenvolvedor relatórios de falhas, números de uso e os comentários que você escrever. Isso é usado só para melhorar o app. Veja a [política de privacidade da Apple](https://www.apple.com/legal/privacy/).
 
 ## E-mails e este site
 
-Se você me escrever, uso seu endereço e sua mensagem para responder e apago tudo quando o assunto estiver resolvido, a menos que a lei exija guardar. Meu provedor de e-mail é a Proton AG, na Suíça.
+Se você enviar um e-mail, seu endereço e sua mensagem são usados para responder e apagados quando o assunto estiver resolvido, a menos que a lei exija guardar. O provedor de e-mail é a Proton AG, na Suíça.
 
 As páginas em /filetransfer/ não usam cookies nem análise de uso. Elas ficam no GitHub, que registra endereços IP por segurança ([declaração de privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Esta política não cobre o restante do blog.
 
@@ -70,7 +70,7 @@ As páginas em /filetransfer/ não usam cookies nem análise de uso. Elas ficam 
 - **Contrato** (art. 6(1)(b) do GDPR): os recursos do app e a sua compra.
 - **Interesses legítimos** (art. 6(1)(f) do GDPR): anúncios não personalizados que pagam o app gratuito, correção de erros, resposta a mensagens e segurança deste site.
 
-Você não precisa fornecer nenhum dado, e o app funciona por completo sem o seu consentimento. Não tomo decisões automatizadas sobre você.
+Você não precisa fornecer nenhum dado, e o app funciona por completo sem o seu consentimento. Nenhuma decisão automatizada é tomada sobre você.
 
 ## Dados fora da UE
 
@@ -82,8 +82,8 @@ Você pode pedir acesso aos seus dados, correção, exclusão ou portabilidade, 
 
 **Você pode se opor a qualquer momento ao uso dos seus dados com base em interesses legítimos.**
 
-Basta me enviar um e-mail. Não tenho dados do próprio app, então envie também ao Google os pedidos sobre anúncios.
+Basta enviar um e-mail. O desenvolvedor não tem dados do próprio app, então envie também ao Google os pedidos sobre anúncios.
 
 ## Crianças e mudanças
 
-O app não é voltado para crianças, e não coleto dados delas de forma consciente. Se esta política mudar, a nova versão aparecerá aqui com a data.
+O app não é voltado para crianças, e dados delas não são coletados de forma consciente. Se esta política mudar, a nova versão aparecerá aqui com a data.

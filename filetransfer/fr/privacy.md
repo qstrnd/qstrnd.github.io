@@ -8,8 +8,8 @@ description: "Quelles données utilise l’app FileTransfer, qui les reçoit et 
 legal: "Mentions légales"
 updated: "En vigueur depuis le 25 décembre 2026"
 ---
-> - Ce que vous envoyez va directement d’un appareil à l’autre. Je ne le reçois jamais.
-> - Il n’y a ni compte, ni analyse d’audience, ni serveur à moi.
+> - Ce que vous envoyez va directement d’un appareil à l’autre. Le développeur ne le reçoit jamais.
+> - Il n’y a ni compte, ni analyse d’audience, ni serveur du développeur.
 > - Sur iPhone et iPad, Google affiche une petite pub et reçoit des données pour cela. Vous pouvez supprimer les pubs pour toujours. L’app Mac n’en a pas.
 
 ## Qui est responsable
@@ -18,7 +18,7 @@ updated: "En vigueur depuis le 25 décembre 2026"
 
 ## Ce qui reste sur vos appareils
 
-L’app enregistre ces données uniquement sur votre appareil, et je ne peux pas les voir :
+L’app enregistre ces données uniquement sur votre appareil, et le développeur ne peut pas les voir :
 
 - votre emoji et votre nom
 - votre historique avec ses fichiers et ses textes : 1 mois par défaut, ou 1 semaine, pour toujours ou désactivé
@@ -29,7 +29,7 @@ Si vous supprimez l’app, ces données sont supprimées. Une clé aléatoire de
 
 ## Ce que voient les autres appareils
 
-Tant que l’app est ouverte, les appareils proches voient votre emoji et votre nom. Un appareil connecté reçoit ce que vous envoyez et le garde ; je ne peux pas le récupérer. Les transferts entre deux apps sont chiffrés.
+Tant que l’app est ouverte, les appareils proches voient votre emoji et votre nom. Un appareil connecté reçoit ce que vous envoyez et le garde ; il n’est pas possible de le récupérer. Les transferts entre deux apps sont chiffrés.
 
 Si vous activez l’accès par navigateur, d’autres personnes de votre réseau Wi-Fi peuvent participer avec votre code. Cette connexion **n’est pas chiffrée** : ne l’utilisez que sur des réseaux de confiance. L’app vous indique le type de navigateur et le nom de l’appareil du visiteur. La page dépose un cookie, nécessaire pour garder la connexion, jusqu’à la fermeture du navigateur.
 
@@ -56,11 +56,11 @@ En savoir plus : [comment Google utilise les données des apps](https://policies
 
 ## App Store et TestFlight
 
-Apple gère les téléchargements et les achats. Je vois des chiffres de vente, mais ni noms ni données de paiement. Si vous partagez les analyses avec les développeurs ou testez l’app avec TestFlight, Apple m’envoie des rapports de plantage, des chiffres d’utilisation et vos commentaires. Je les utilise uniquement pour améliorer l’app. Voir la [politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/).
+Apple gère les téléchargements et les achats. Le développeur voit des chiffres de vente, mais ni noms ni données de paiement. Si vous partagez les analyses avec les développeurs ou testez l’app avec TestFlight, Apple envoie au développeur des rapports de plantage, des chiffres d’utilisation et vos commentaires. Ils servent uniquement à améliorer l’app. Voir la [politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/).
 
 ## E-mails et ce site
 
-Si vous m’écrivez, j’utilise votre adresse et votre message pour répondre, puis je les supprime une fois la question réglée, sauf si la loi m’oblige à les garder. Mon fournisseur d’e-mail est Proton AG, en Suisse.
+Si vous envoyez un e-mail, votre adresse et votre message servent à vous répondre, puis sont supprimés une fois la question réglée, sauf si la loi oblige à les garder. Le fournisseur d’e-mail est Proton AG, en Suisse.
 
 Les pages sous /filetransfer/ n’utilisent ni cookies ni analyse d’audience. Elles sont hébergées par GitHub, qui enregistre les adresses IP pour la sécurité ([déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Cette politique ne couvre pas le reste du blog.
 
@@ -70,7 +70,7 @@ Les pages sous /filetransfer/ n’utilisent ni cookies ni analyse d’audience. 
 - **Contrat** (art. 6, § 1, b du RGPD) : les fonctions de l’app et votre achat.
 - **Intérêts légitimes** (art. 6, § 1, f du RGPD) : les pubs non personnalisées qui financent l’app gratuite, la correction des erreurs, les réponses aux messages et la sécurité de ce site.
 
-Vous n’êtes pas obligé de fournir des données, et l’app fonctionne entièrement sans votre consentement. Je ne prends aucune décision automatisée à votre sujet.
+Vous n’êtes pas obligé de fournir des données, et l’app fonctionne entièrement sans votre consentement. Aucune décision automatisée n’est prise à votre sujet.
 
 ## Données hors de l’UE
 
@@ -82,8 +82,8 @@ Vous pouvez demander l’accès à vos données, leur rectification, leur efface
 
 **Vous pouvez vous opposer à tout moment à l’utilisation de vos données fondée sur des intérêts légitimes.**
 
-Un e-mail suffit. Je n’ai aucune donnée provenant de l’app elle-même : adressez donc aussi à Google les demandes concernant la publicité.
+Un e-mail suffit. Le développeur n’a aucune donnée provenant de l’app elle-même : adressez donc aussi à Google les demandes concernant la publicité.
 
 ## Enfants et modifications
 
-L’app ne s’adresse pas aux enfants, et je ne collecte pas sciemment leurs données. Si cette politique change, la nouvelle version paraîtra ici avec sa date.
+L’app ne s’adresse pas aux enfants, et leurs données ne sont pas collectées sciemment. Si cette politique change, la nouvelle version paraîtra ici avec sa date.

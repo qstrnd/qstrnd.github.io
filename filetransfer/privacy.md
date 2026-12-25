@@ -8,8 +8,8 @@ description: What data the FileTransfer app uses, who receives it, and your righ
 legal: Legal notice
 updated: "Valid from 25 December 2026"
 ---
-> - What you send goes directly from device to device. I never receive it.
-> - There is no account, no analytics and no server of mine.
+> - What you send goes directly from device to device. The developer never receives it.
+> - There is no account, no analytics and no server run by the developer.
 > - On iPhone and iPad, Google shows a small ad and receives data for it. You can remove ads for good. The Mac app has none.
 
 ## Who is responsible
@@ -18,7 +18,7 @@ updated: "Valid from 25 December 2026"
 
 ## What stays on your devices
 
-The app stores this only on your device, and I can't see it:
+The app stores this only on your device, and the developer can't see it:
 
 - your emoji and name
 - your transfer history with its files and texts: 1 month by default, or 1 week, forever or off
@@ -29,7 +29,7 @@ Delete the app, and this data is deleted. A random device key can stay in the sy
 
 ## What other devices see
 
-While the app is open, devices nearby see your emoji and name. A device you connect to receives what you send and keeps it; I can't call it back. Transfers between two apps are encrypted.
+While the app is open, devices nearby see your emoji and name. A device you connect to receives what you send and keeps it; it can't be called back. Transfers between two apps are encrypted.
 
 If you turn on browser access, others on your Wi-Fi can join with your code. This connection is **not encrypted**, so use it only on networks you trust. The app shows you the visitor's browser type and device name. The page sets one cookie, which it needs to keep the visitor connected, until the browser is closed.
 
@@ -56,11 +56,11 @@ More from Google: [how it uses data from apps](https://policies.google.com/techn
 
 ## App Store and TestFlight
 
-Apple handles downloads and purchases. I see sales figures, but no names or payment details. If you share analytics with developers, or test the app with TestFlight, Apple sends me crash reports, usage figures and any feedback you write. I use them only to improve the app. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+Apple handles downloads and purchases. The developer sees sales figures, but no names or payment details. If you share analytics with developers, or test the app with TestFlight, Apple sends the developer crash reports, usage figures and any feedback you write. They are used only to improve the app. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
 ## Emails and this website
 
-If you write to me, I use your address and message to answer, and delete them when the matter is settled, unless a law requires me to keep them. My email provider is Proton AG in Switzerland.
+If you send an email, your address and message are used to answer it and are deleted when the matter is settled, unless a law requires keeping them. The email provider is Proton AG in Switzerland.
 
 The pages under /filetransfer/ use no cookies and no analytics. They are hosted by GitHub, which logs visitors' IP addresses for security ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). This policy doesn't cover the rest of the blog.
 
@@ -70,7 +70,7 @@ The pages under /filetransfer/ use no cookies and no analytics. They are hosted 
 - **Contract** (Art. 6(1)(b) GDPR): the app's features and your purchase.
 - **Legitimate interests** (Art. 6(1)(f) GDPR): non-personalized ads that pay for the free app, fixing errors, answering messages and keeping this website secure.
 
-You don't have to give any data, and the app works fully without your consent. I make no automated decisions about you.
+You don't have to give any data, and the app works fully without your consent. No automated decisions are made about you.
 
 ## Data outside the EU
 
@@ -82,8 +82,8 @@ You can ask for access to your data, its correction, deletion or transfer, and f
 
 **You can object at any time to the use of your data based on legitimate interests.**
 
-An email to me is enough. I have no data from the app itself, so please send requests about ads to Google as well.
+An email is enough. The developer has no data from the app itself, so please send requests about ads to Google as well.
 
 ## Children and changes
 
-The app isn't aimed at children, and I don't knowingly collect data from them. If this policy changes, the new version appears here with its date.
+The app isn't aimed at children, and no data is knowingly collected from them. If this policy changes, the new version appears here with its date.
