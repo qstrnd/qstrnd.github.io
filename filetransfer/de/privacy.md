@@ -20,7 +20,7 @@ Die folgenden Daten speichert die App nur auf deinem Gerät. Wir können sie nic
 
 - **Profil** – dein Emoji und deinen Namen
 - **Übertragungen** – deinen Verlauf mit Dateien und Texten: standardmäßig 1 Monat, wahlweise 1 Woche, für immer oder gar nicht
-- **Verbindungen** – Geräte, mit denen du verbunden warst: Name, zufällige Kennung, Schlüssel, Zeitpunkt und ob du ihnen vertraust
+- **Verbindungen** – Geräte, mit denen du verbunden warst: Name, zufällige Kennung, Schlüssel und Zeitpunkt
 - **Einstellungen** – deine Einstellungen und wie viele Übertragungen geklappt haben, um im passenden Moment um eine Bewertung zu bitten
 
 Siri, Kurzbefehle und das Widget können dir die Namen von Geräten anbieten, mit denen du verbunden warst. Dafür gibt die App diese Namen auf deinem Gerät an iOS weiter.

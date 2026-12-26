@@ -20,7 +20,7 @@ L’app enregistre les données suivantes uniquement sur votre appareil. Nous ne
 
 - **Profil** – votre emoji et votre nom
 - **Transferts** – votre historique avec ses fichiers et ses textes : 1 mois par défaut, ou 1 semaine, pour toujours ou désactivé
-- **Connexions** – les appareils auxquels vous vous êtes connecté : nom, identifiant aléatoire, clé, heure et si vous leur faites confiance
+- **Connexions** – les appareils auxquels vous vous êtes connecté : nom, identifiant aléatoire, clé et heure
 - **Préférences** – vos réglages et le nombre de transferts réussis, pour choisir le bon moment de demander une note
 
 Siri, Raccourcis et le widget peuvent vous proposer les noms des appareils auxquels vous vous êtes connecté. Pour cela, l’app partage ces noms avec iOS sur votre appareil.

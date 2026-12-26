@@ -20,7 +20,7 @@ L’app conserva i seguenti dati solo sul tuo dispositivo. Noi non possiamo vede
 
 - **Profilo** – la tua emoji e il tuo nome
 - **Trasferimenti** – la cronologia con file e testi: 1 mese se non cambi nulla, oppure 1 settimana, per sempre o disattivata
-- **Collegamenti** – i dispositivi a cui ti sei collegato: nome, identificativo casuale, chiave, orario e se li ritieni affidabili
+- **Collegamenti** – i dispositivi a cui ti sei collegato: nome, identificativo casuale, chiave e orario
 - **Preferenze** – le tue impostazioni e quanti trasferimenti sono riusciti, per scegliere il momento giusto in cui chiedere una valutazione
 
 Siri, Comandi Rapidi e il widget possono proporti i nomi dei dispositivi a cui ti sei collegato. Per questo l’app condivide quei nomi con iOS sul tuo dispositivo.

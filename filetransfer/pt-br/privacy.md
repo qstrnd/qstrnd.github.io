@@ -20,7 +20,7 @@ O app guarda os seguintes dados apenas no seu dispositivo. Não podemos vê-los:
 
 - **Perfil** – seu emoji e seu nome
 - **Transferências** – seu histórico com arquivos e textos: 1 mês por padrão, ou 1 semana, para sempre ou desativado
-- **Conexões** – dispositivos aos quais você se conectou: nome, identificador aleatório, chave, horário e se você confia neles
+- **Conexões** – dispositivos aos quais você se conectou: nome, identificador aleatório, chave e horário
 - **Preferências** – seus ajustes e quantas transferências deram certo, para escolher um bom momento de pedir uma avaliação
 
 A Siri, o app Atalhos e o widget podem oferecer os nomes dos dispositivos aos quais você se conectou. Para isso, o app compartilha esses nomes com o iOS no seu dispositivo.
