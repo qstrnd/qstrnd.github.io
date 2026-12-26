@@ -18,7 +18,7 @@ The app stores the following data only on your device. We can't see it:
 
 - **Profile** – your emoji and name
 - **Transfers** – your transfer history with its files and texts: 1 month by default, or 1 week, forever or off
-- **Connections** – devices you've connected to: name, random ID, key, time and whether you trust them
+- **Connections** – devices you've connected to: name, random ID, key and time
 - **Preferences** – your settings, and how many transfers have worked, to choose a good moment to ask for a rating
 
 Siri, Shortcuts and the widget can offer the names of devices you've connected to. For this, the app shares these names with iOS on your device.
