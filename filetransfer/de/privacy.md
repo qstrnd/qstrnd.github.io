@@ -6,7 +6,7 @@ title: "Datenschutzerklärung"
 page_title: "Datenschutzerklärung für FileTransfer"
 description: "Welche Daten die App FileTransfer verwendet, wer sie erhält und welche Rechte du nach der DSGVO hast."
 legal: "Impressum"
-updated: "Gültig ab 25. Dezember 2026"
+updated: "Gültig ab 26. Dezember 2026"
 ---
 > - Was du sendest, geht direkt von Gerät zu Gerät. Der Entwickler erhält es nie.
 > - Es gibt kein Konto, keine Analyse und keinen Server des Entwicklers.
@@ -22,7 +22,7 @@ Die App speichert dies nur auf deinem Gerät, und der Entwickler kann es nicht s
 
 - dein Emoji und deinen Namen
 - deinen Verlauf mit Dateien und Texten: standardmäßig 1 Monat, wahlweise 1 Woche, für immer oder gar nicht
-- Geräte, mit denen du verbunden warst: Name, zufällige Kennung, Schlüssel und Zeitpunkt
+- Geräte, mit denen du verbunden warst: Name, zufällige Kennung, Schlüssel, Zeitpunkt und ob du ihnen vertraust
 - deine Einstellungen und wie viele Übertragungen geklappt haben, um im passenden Moment um eine Bewertung zu bitten
 
 Löschst du die App, werden diese Daten gelöscht. Ein zufälliger Geräteschlüssel kann im Schlüsselbund des Systems bleiben; er sagt nichts über dich aus. Backups deines Geräts können Daten der App enthalten.
@@ -33,7 +33,9 @@ Solange die App offen ist, sehen Geräte in der Nähe dein Emoji und deinen Name
 
 Schaltest du den Browserzugriff ein, können andere in deinem WLAN mit deinem Code beitreten. Diese Verbindung ist **nicht verschlüsselt**; nutze sie nur in Netzwerken, denen du vertraust. Die App zeigt dir Browsertyp und Gerätename des Besuchs. Die Seite setzt ein Cookie, das nötig ist, um die Verbindung zu halten, bis der Browser geschlossen wird.
 
-Die App fragt nach Zugriff auf das lokale Netzwerk und auf deine Fotomediathek, dort nur zum Sichern. Beides kannst du jederzeit in den Einstellungen zurücknehmen.
+Die App fragt nach Zugriff auf das lokale Netzwerk und auf deine Fotomediathek, um Fotos zu sichern. Nutzt du „Neuestes Foto senden“, fragt sie auch, ob sie deine Fotos sehen darf: Sie sucht dann nur dein neuestes Foto oder Video heraus, um es an das Gerät zu senden, das du wählst. All das kannst du jederzeit in den Einstellungen zurücknehmen.
+
+Siri, Kurzbefehle und das Widget können dir die Namen von Geräten anbieten, mit denen du verbunden warst. Dafür gibt die App diese Namen auf deinem Gerät an iOS weiter.
 
 ## Werbung von Google
 

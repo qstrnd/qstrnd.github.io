@@ -6,7 +6,7 @@ title: Privacy Policy
 page_title: Privacy Policy for FileTransfer
 description: What data the FileTransfer app uses, who receives it, and your rights under the GDPR.
 legal: Legal notice
-updated: "Valid from 25 December 2026"
+updated: "Valid from 26 December 2026"
 ---
 > - What you send goes directly from device to device. The developer never receives it.
 > - There is no account, no analytics and no server run by the developer.
@@ -22,7 +22,7 @@ The app stores this only on your device, and the developer can't see it:
 
 - your emoji and name
 - your transfer history with its files and texts: 1 month by default, or 1 week, forever or off
-- devices you've connected to: name, random ID, key and time
+- devices you've connected to: name, random ID, key, time and whether you trust them
 - your settings, and how many transfers have worked, to choose a good moment to ask for a rating
 
 Delete the app, and this data is deleted. A random device key can stay in the system's Keychain; it says nothing about you. Backups of your device can contain the app's data.
@@ -33,7 +33,9 @@ While the app is open, devices nearby see your emoji and name. A device you conn
 
 If you turn on browser access, others on your Wi-Fi can join with your code. This connection is **not encrypted**, so use it only on networks you trust. The app shows you the visitor's browser type and device name. The page sets one cookie, which it needs to keep the visitor connected, until the browser is closed.
 
-The app asks for access to the local network, and to your photo library only to save photos. You can take both back in Settings at any time.
+The app asks for access to the local network, and to your photo library to save photos. If you use Send Latest Photo, it also asks to see your photos: it then looks up only your newest photo or video, to send it to the device you choose. You can take all of this back in Settings at any time.
+
+Siri, Shortcuts and the widget can offer the names of devices you've connected to. For this, the app shares these names with iOS on your device.
 
 ## Ads from Google
 

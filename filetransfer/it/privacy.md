@@ -6,7 +6,7 @@ title: "Informativa sulla privacy"
 page_title: "Informativa sulla privacy di FileTransfer"
 description: "Quali dati usa l’app FileTransfer, chi li riceve e quali diritti hai secondo il GDPR."
 legal: "Note legali"
-updated: "In vigore dal 25 dicembre 2026"
+updated: "In vigore dal 26 dicembre 2026"
 ---
 > - Ciò che invii va direttamente da un dispositivo all’altro. Lo sviluppatore non lo riceve mai.
 > - Non ci sono account, analisi né un server dello sviluppatore.
@@ -22,7 +22,7 @@ L’app salva questi dati solo sul tuo dispositivo e lo sviluppatore non può ve
 
 - la tua emoji e il tuo nome
 - la cronologia con file e testi: 1 mese se non cambi nulla, oppure 1 settimana, per sempre o disattivata
-- i dispositivi a cui ti sei collegato: nome, identificativo casuale, chiave e orario
+- i dispositivi a cui ti sei collegato: nome, identificativo casuale, chiave, orario e se li ritieni affidabili
 - le tue impostazioni e quanti trasferimenti sono riusciti, per scegliere il momento giusto in cui chiedere una valutazione
 
 Se elimini l’app, questi dati vengono eliminati. Una chiave casuale del dispositivo può restare nel portachiavi del sistema; non dice nulla di te. I backup del dispositivo possono contenere i dati dell’app.
@@ -33,7 +33,9 @@ Mentre l’app è aperta, i dispositivi vicini vedono la tua emoji e il tuo nome
 
 Se attivi l’accesso dal browser, altri sulla tua rete Wi-Fi possono partecipare con il tuo codice. Questa connessione **non è cifrata**: usala solo su reti di cui ti fidi. L’app ti mostra il tipo di browser e il nome del dispositivo del visitatore. La pagina imposta un cookie, necessario per mantenere il collegamento, fino alla chiusura del browser.
 
-L’app chiede l’accesso alla rete locale e alla libreria foto, quest’ultima solo per salvare le foto. Puoi revocare entrambi in Impostazioni quando vuoi.
+L’app chiede l’accesso alla rete locale e alla libreria foto per salvare le foto. Se usi “Invia ultima foto”, chiede anche di vedere le tue foto: in quel caso cerca solo la foto o il video più recente, per inviarlo al dispositivo che scegli. Puoi revocare tutti questi accessi in Impostazioni quando vuoi.
+
+Siri, Comandi Rapidi e il widget possono proporti i nomi dei dispositivi a cui ti sei collegato. Per questo l’app condivide quei nomi con iOS sul tuo dispositivo.
 
 ## Pubblicità di Google
 

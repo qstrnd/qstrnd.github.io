@@ -6,7 +6,7 @@ title: "Política de privacidad"
 page_title: "Política de privacidad de FileTransfer"
 description: "Qué datos usa la app FileTransfer, quién los recibe y qué derechos tienes según el RGPD."
 legal: "Aviso legal"
-updated: "En vigor desde el 25 de diciembre de 2026"
+updated: "En vigor desde el 26 de diciembre de 2026"
 ---
 > - Lo que envías va directamente de un dispositivo a otro. El desarrollador nunca lo recibe.
 > - No hay cuenta, ni analíticas, ni servidor del desarrollador.
@@ -22,7 +22,7 @@ La app guarda esto solo en tu dispositivo y el desarrollador no puede verlo:
 
 - tu emoji y tu nombre
 - tu historial con sus archivos y textos: 1 mes por defecto, o 1 semana, para siempre o desactivado
-- los dispositivos a los que te has conectado: nombre, identificador aleatorio, clave y hora
+- los dispositivos a los que te has conectado: nombre, identificador aleatorio, clave, hora y si confías en ellos
 - tus ajustes y cuántas transferencias han funcionado, para elegir un buen momento para pedir una valoración
 
 Si borras la app, estos datos se borran. Una clave aleatoria del dispositivo puede quedar en el llavero del sistema; no dice nada sobre ti. Las copias de seguridad de tu dispositivo pueden contener datos de la app.
@@ -33,7 +33,9 @@ Mientras la app está abierta, los dispositivos cercanos ven tu emoji y tu nombr
 
 Si activas el acceso desde el navegador, otras personas de tu red Wi-Fi pueden unirse con tu código. Esta conexión **no está cifrada**: úsala solo en redes de confianza. La app te muestra el tipo de navegador y el nombre del dispositivo visitante. La página guarda una cookie, necesaria para mantener la conexión, hasta que se cierra el navegador.
 
-La app pide acceso a la red local y a tu fototeca, esta última solo para guardar fotos. Puedes retirar ambos en Ajustes cuando quieras.
+La app pide acceso a la red local y a tu fototeca para guardar fotos. Si usas «Enviar última foto», también pide ver tus fotos: entonces busca solo tu foto o vídeo más reciente, para enviarlo al dispositivo que elijas. Puedes retirar todos estos permisos en Ajustes cuando quieras.
+
+Siri, Atajos y el widget pueden ofrecerte los nombres de los dispositivos a los que te has conectado. Para ello, la app comparte esos nombres con iOS en tu dispositivo.
 
 ## Anuncios de Google
 

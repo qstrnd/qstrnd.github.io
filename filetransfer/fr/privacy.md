@@ -6,7 +6,7 @@ title: "Politique de confidentialité"
 page_title: "Politique de confidentialité de FileTransfer"
 description: "Quelles données utilise l’app FileTransfer, qui les reçoit et quels sont vos droits selon le RGPD."
 legal: "Mentions légales"
-updated: "En vigueur depuis le 25 décembre 2026"
+updated: "En vigueur depuis le 26 décembre 2026"
 ---
 > - Ce que vous envoyez va directement d’un appareil à l’autre. Le développeur ne le reçoit jamais.
 > - Il n’y a ni compte, ni analyse d’audience, ni serveur du développeur.
@@ -22,7 +22,7 @@ L’app enregistre ces données uniquement sur votre appareil, et le développeu
 
 - votre emoji et votre nom
 - votre historique avec ses fichiers et ses textes : 1 mois par défaut, ou 1 semaine, pour toujours ou désactivé
-- les appareils auxquels vous vous êtes connecté : nom, identifiant aléatoire, clé et heure
+- les appareils auxquels vous vous êtes connecté : nom, identifiant aléatoire, clé, heure et si vous leur faites confiance
 - vos réglages et le nombre de transferts réussis, pour choisir le bon moment de demander une note
 
 Si vous supprimez l’app, ces données sont supprimées. Une clé aléatoire de l’appareil peut rester dans le trousseau du système ; elle ne dit rien sur vous. Les sauvegardes de votre appareil peuvent contenir les données de l’app.
@@ -33,7 +33,9 @@ Tant que l’app est ouverte, les appareils proches voient votre emoji et votre 
 
 Si vous activez l’accès par navigateur, d’autres personnes de votre réseau Wi-Fi peuvent participer avec votre code. Cette connexion **n’est pas chiffrée** : ne l’utilisez que sur des réseaux de confiance. L’app vous indique le type de navigateur et le nom de l’appareil du visiteur. La page dépose un cookie, nécessaire pour garder la connexion, jusqu’à la fermeture du navigateur.
 
-L’app demande l’accès au réseau local et à votre photothèque, uniquement pour y enregistrer des photos. Vous pouvez retirer les deux à tout moment dans Réglages.
+L’app demande l’accès au réseau local et à votre photothèque pour y enregistrer des photos. Si vous utilisez « Envoyer la dernière photo », elle demande aussi à voir vos photos : elle cherche alors uniquement votre photo ou vidéo la plus récente, pour l’envoyer à l’appareil que vous choisissez. Vous pouvez retirer tous ces accès à tout moment dans Réglages.
+
+Siri, Raccourcis et le widget peuvent vous proposer les noms des appareils auxquels vous vous êtes connecté. Pour cela, l’app partage ces noms avec iOS sur votre appareil.
 
 ## Publicités de Google
 
