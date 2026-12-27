@@ -6,7 +6,7 @@ title: Privacy Policy
 page_title: Privacy Policy for FileTransfer
 description: What data the FileTransfer app uses, who receives it, and your rights under the GDPR.
 legal: Legal notice
-updated: "Last updated: 26 December 2026"
+updated: "Last updated: 27 December 2026"
 ---
 This Privacy Policy explains how FileTransfer ("we", "our" or "us") uses and protects your information when you use the FileTransfer app.
 
@@ -68,6 +68,8 @@ Apple handles downloads and purchases. We see sales figures, but no names or pay
 
 If you send an email, your address and message are used to answer it and are deleted when the matter is settled, unless a law requires keeping them. The email provider is Proton AG in Switzerland.
 
+If you send feedback in the app, we receive your message with the app version, device type and system version, but no name or address. Amazon Web Services EMEA SARL in Luxembourg passes it on to us as an email through its data center in Frankfurt. It handles your IP address to do so; we don't see it. We use feedback only to improve the app and delete it when it's no longer needed.
+
 The pages under /filetransfer/ use no cookies and no analytics. They are hosted by GitHub, which logs visitors' IP addresses for security ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). This policy doesn't cover the rest of the blog.
 
 ## 7. Legal Bases
@@ -88,7 +90,7 @@ You can ask for access to your data, its correction, deletion or transfer, and f
 
 **You can object at any time to the use of your data based on legitimate interests.**
 
-An email is enough. We have no data from the app itself, so please send requests about ads to Google as well.
+An email is enough. Apart from feedback you send, we have no data from the app, so please send requests about ads to Google as well.
 
 ## 10. Children's Privacy
 

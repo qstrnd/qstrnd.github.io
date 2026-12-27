@@ -6,7 +6,7 @@ title: "Política de privacidad"
 page_title: "Política de privacidad de FileTransfer"
 description: "Qué datos usa la app FileTransfer, quién los recibe y qué derechos tienes según el RGPD."
 legal: "Aviso legal"
-updated: "Última actualización: 26 de diciembre de 2026"
+updated: "Última actualización: 27 de diciembre de 2026"
 ---
 Esta Política de privacidad explica cómo FileTransfer («nosotros» o «nuestro») usa y protege tu información cuando utilizas la app FileTransfer.
 
@@ -70,6 +70,8 @@ Apple gestiona las descargas y las compras. Vemos cifras de ventas, pero no nomb
 
 Si envías un correo, tu dirección y tu mensaje se usan para responder y se borran cuando el asunto queda resuelto, salvo que una ley obligue a conservarlos. El proveedor de correo es Proton AG, en Suiza.
 
+Si envías comentarios desde la app, recibimos tu mensaje con la versión de la app, el tipo de dispositivo y la versión del sistema, pero ningún nombre ni dirección. Amazon Web Services EMEA SARL, en Luxemburgo, nos lo reenvía como correo a través de su centro de datos de Fráncfort. Para ello trata tu dirección IP; nosotros no la vemos. Usamos los comentarios solo para mejorar la app y los borramos cuando ya no hacen falta.
+
 Las páginas de /filetransfer/ no usan cookies ni analíticas. Están alojadas en GitHub, que registra las direcciones IP por seguridad ([declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Esta política no cubre el resto del blog.
 
 ## 7. Bases legales
@@ -90,7 +92,7 @@ Puedes pedir acceso a tus datos, su rectificación, supresión o portabilidad, y
 
 **Puedes oponerte en cualquier momento al uso de tus datos basado en intereses legítimos.**
 
-Basta con un correo. No tenemos datos de la propia app, así que envía también a Google las solicitudes sobre anuncios.
+Basta con un correo. Aparte de los comentarios que envíes, no tenemos datos de la app, así que envía también a Google las solicitudes sobre anuncios.
 
 ## 10. Privacidad de los menores
 

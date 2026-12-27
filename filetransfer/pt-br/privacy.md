@@ -6,7 +6,7 @@ title: "Política de Privacidade"
 page_title: "Política de Privacidade do FileTransfer"
 description: "Quais dados o app FileTransfer usa, quem os recebe e quais são os seus direitos segundo o GDPR."
 legal: "Aviso legal"
-updated: "Última atualização: 26 de dezembro de 2026"
+updated: "Última atualização: 27 de dezembro de 2026"
 ---
 Esta Política de Privacidade explica como o FileTransfer (“nós” ou “nosso”) usa e protege suas informações quando você usa o app FileTransfer.
 
@@ -70,6 +70,8 @@ A Apple cuida dos downloads e das compras. Vemos números de vendas, mas não no
 
 Se você enviar um e-mail, seu endereço e sua mensagem são usados para responder e apagados quando o assunto estiver resolvido, a menos que a lei exija guardar. O provedor de e-mail é a Proton AG, na Suíça.
 
+Se você enviar um comentário pelo app, recebemos sua mensagem com a versão do app, o tipo de aparelho e a versão do sistema, mas nenhum nome ou endereço. A Amazon Web Services EMEA SARL, em Luxemburgo, a encaminha para nós como e-mail pelo seu data center em Frankfurt. Para isso, ela trata seu endereço IP; nós não o vemos. Usamos os comentários só para melhorar o app e os apagamos quando não são mais necessários.
+
 As páginas em /filetransfer/ não usam cookies nem análise de uso. Elas ficam no GitHub, que registra endereços IP por segurança ([declaração de privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Esta política não cobre o restante do blog.
 
 ## 7. Bases legais
@@ -90,7 +92,7 @@ Você pode pedir acesso aos seus dados, correção, exclusão ou portabilidade, 
 
 **Você pode se opor a qualquer momento ao uso dos seus dados com base em interesses legítimos.**
 
-Basta um e-mail. Não temos dados do próprio app; por isso, envie também ao Google os pedidos sobre anúncios.
+Basta um e-mail. Fora os comentários que você envia, não temos dados do app; por isso, envie também ao Google os pedidos sobre anúncios.
 
 ## 10. Privacidade das crianças
 

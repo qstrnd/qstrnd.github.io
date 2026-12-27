@@ -6,7 +6,7 @@ title: "Datenschutzerklärung"
 page_title: "Datenschutzerklärung für FileTransfer"
 description: "Welche Daten die App FileTransfer verwendet, wer sie erhält und welche Rechte du nach der DSGVO hast."
 legal: "Impressum"
-updated: "Zuletzt aktualisiert: 26. Dezember 2026"
+updated: "Zuletzt aktualisiert: 27. Dezember 2026"
 ---
 Diese Datenschutzerklärung beschreibt, wie FileTransfer („wir“, „unser“ oder „uns“) deine Daten verwendet und schützt, wenn du die App FileTransfer nutzt.
 
@@ -70,6 +70,8 @@ Downloads und Käufe wickelt Apple ab. Wir sehen Verkaufszahlen, aber keine Name
 
 Schreibst du eine E-Mail, werden deine Adresse und Nachricht für die Antwort verwendet und gelöscht, wenn die Sache erledigt ist, sofern kein Gesetz die Aufbewahrung verlangt. Der E-Mail-Anbieter ist die Proton AG in der Schweiz.
 
+Sendest du Feedback in der App, erhalten wir deine Nachricht mit App-Version, Gerätetyp und Systemversion, aber keinen Namen und keine Adresse. Die Amazon Web Services EMEA SARL in Luxemburg leitet sie über ihr Rechenzentrum in Frankfurt als E-Mail an uns weiter. Dabei verarbeitet sie deine IP-Adresse; wir sehen sie nicht. Wir nutzen Feedback nur, um die App zu verbessern, und löschen es, wenn es nicht mehr gebraucht wird.
+
 Die Seiten unter /filetransfer/ verwenden keine Cookies und keine Analyse. Sie liegen bei GitHub, das IP-Adressen aus Sicherheitsgründen protokolliert ([Datenschutzhinweise von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Für den Rest des Blogs gilt diese Erklärung nicht.
 
 ## 7. Rechtsgrundlagen
@@ -90,7 +92,7 @@ Du kannst Auskunft über deine Daten, ihre Berichtigung, Löschung oder Übertra
 
 **Du kannst der Verarbeitung aufgrund berechtigter Interessen jederzeit widersprechen.**
 
-Eine E-Mail genügt. Aus der App selbst haben wir keine Daten; wende dich bei Fragen zur Werbung deshalb auch an Google.
+Eine E-Mail genügt. Außer Feedback, das du sendest, haben wir keine Daten aus der App; wende dich bei Fragen zur Werbung deshalb auch an Google.
 
 ## 10. Datenschutz bei Kindern
 

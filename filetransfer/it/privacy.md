@@ -6,7 +6,7 @@ title: "Informativa sulla privacy"
 page_title: "Informativa sulla privacy di FileTransfer"
 description: "Quali dati usa l’app FileTransfer, chi li riceve e quali diritti hai secondo il GDPR."
 legal: "Note legali"
-updated: "Ultimo aggiornamento: 26 dicembre 2026"
+updated: "Ultimo aggiornamento: 27 dicembre 2026"
 ---
 Questa Informativa sulla privacy spiega come FileTransfer (“noi” o “nostro”) usa e protegge le tue informazioni quando utilizzi l’app FileTransfer.
 
@@ -70,6 +70,8 @@ Apple gestisce download e acquisti. Vediamo i dati di vendita, ma non nomi né d
 
 Se invii un’email, il tuo indirizzo e il messaggio vengono usati per rispondere ed eliminati quando la questione è risolta, salvo obblighi di legge. Il fornitore di posta è Proton AG, in Svizzera.
 
+Se invii un commento dall’app, riceviamo il tuo messaggio con la versione dell’app, il tipo di dispositivo e la versione del sistema, ma nessun nome o indirizzo. Amazon Web Services EMEA SARL, in Lussemburgo, ce lo inoltra come email tramite il suo data center di Francoforte. Per farlo tratta il tuo indirizzo IP; noi non lo vediamo. Usiamo i commenti solo per migliorare l’app e li eliminiamo quando non servono più.
+
 Le pagine sotto /filetransfer/ non usano cookie né analisi. Sono ospitate da GitHub, che registra gli indirizzi IP per sicurezza ([informativa sulla privacy di GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Questa informativa non riguarda il resto del blog.
 
 ## 7. Basi giuridiche
@@ -90,7 +92,7 @@ Puoi chiedere l’accesso ai tuoi dati, la loro rettifica, cancellazione o porta
 
 **Puoi opporti in qualsiasi momento all’uso dei tuoi dati basato su interessi legittimi.**
 
-Basta un’email. Non abbiamo dati provenienti dall’app stessa, quindi invia anche a Google le richieste sulla pubblicità.
+Basta un’email. A parte i commenti che invii, non abbiamo dati provenienti dall’app, quindi invia anche a Google le richieste sulla pubblicità.
 
 ## 10. Privacy dei minori
 
