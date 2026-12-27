@@ -29,7 +29,7 @@ Se elimini l’app, questi dati vengono eliminati. Una chiave casuale del dispos
 
 **Statistiche di utilizzo.** Per capire quali funzioni vengono usate, l’app conta eventi come «foto inviata» o «pagina del browser aperta». Con ciascuno invia la versione dell’app, il tipo di dispositivo (iPhone, iPad o Mac), l’ora senza i minuti e se era la prima volta, cosa che ricorda sul tuo dispositivo. Non è incluso alcun identificativo tuo o del dispositivo, quindi non possiamo distinguere le persone. Ciò che invii, i nomi e le dimensioni esatte non sono mai inclusi. Se qualcuno si unisce da un browser, viene contato solo il suo sistema, ad esempio Windows.
 
-Il nostro fornitore è TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germania. Il tuo indirizzo IP è necessario per la trasmissione; secondo TelemetryDeck non viene conservato. Puoi disattivare le statistiche in qualsiasi momento: menu ⋯ › Statistiche di utilizzo › No.
+Il nostro fornitore è TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germania. Il tuo indirizzo IP è necessario per la trasmissione; secondo TelemetryDeck non viene conservato. Le statistiche sono anonimizzate e servono solo a migliorare le funzioni dell’app. Non vengono mai usate per la pubblicità.
 
 ## 2. Condivisione con altri dispositivi
 

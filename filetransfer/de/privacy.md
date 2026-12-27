@@ -29,7 +29,7 @@ Löschst du die App, werden diese Daten gelöscht. Ein zufälliger Geräteschlü
 
 **Nutzungsstatistik.** Um zu sehen, welche Funktionen genutzt werden, zählt die App Ereignisse wie „Foto gesendet“ oder „Browserseite geöffnet“. Dazu sendet sie jeweils die App-Version, die Art des Geräts (iPhone, iPad oder Mac), die Stunde und ob es das erste Mal war; das merkt sie sich auf deinem Gerät. Eine Kennung von dir oder deinem Gerät ist nicht dabei, wir können Personen also nicht unterscheiden. Was du sendest, Namen und genaue Größen sind nie enthalten. Tritt jemand im Browser bei, wird nur das System gezählt, zum Beispiel Windows.
 
-Unser Dienstleister dafür ist die TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg. Für die Übertragung wird deine IP-Adresse benötigt; laut TelemetryDeck wird sie nicht gespeichert. Du kannst die Statistik jederzeit ausschalten: ⋯-Menü › Nutzungsstatistik › Aus.
+Unser Dienstleister dafür ist die TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg. Für die Übertragung wird deine IP-Adresse benötigt; laut TelemetryDeck wird sie nicht gespeichert. Die Statistik ist anonymisiert und dient nur dazu, die Funktionen der App zu verbessern. Für Werbung wird sie nie verwendet.
 
 ## 2. Teilen mit anderen Geräten
 
