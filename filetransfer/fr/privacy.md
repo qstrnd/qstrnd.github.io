@@ -70,7 +70,9 @@ Apple gère les téléchargements et les achats. Nous voyons des chiffres de ven
 
 Si vous envoyez un e-mail, votre adresse et votre message servent à vous répondre, puis sont supprimés une fois la question réglée, sauf si la loi oblige à les garder. Le fournisseur d’e-mail est Proton AG, en Suisse.
 
-Si vous envoyez des commentaires depuis l’app, nous recevons votre message avec la version de l’app, le type d’appareil et la version du système, mais ni nom ni adresse. Amazon Web Services EMEA SARL, au Luxembourg, nous le transmet par e-mail via son centre de données de Francfort. Pour cela, elle traite votre adresse IP ; nous ne la voyons pas. Nous utilisons les commentaires uniquement pour améliorer l’app et les supprimons quand ils ne sont plus utiles.
+Si vous envoyez des commentaires depuis l’app, nous recevons votre message, les captures d’écran que vous ajoutez, la version de l’app, le type d’appareil et la version du système, mais ni nom ni adresse. Amazon Web Services EMEA SARL, au Luxembourg, nous les transmet via son centre de données de Francfort. Nous utilisons les commentaires uniquement pour améliorer l’app et les supprimons quand ils ne sont plus utiles. Les captures d’écran sont supprimées après 30 jours.
+
+Pour éviter les envois massifs, le service compte les messages pendant une journée. Pour cela, il enregistre votre adresse IP et un identifiant aléatoire de l’app, tous deux uniquement sous forme brouillée (hachée), et les supprime en quelques jours.
 
 Les pages sous /filetransfer/ n’utilisent ni cookies ni analyse d’audience. Elles sont hébergées par GitHub, qui enregistre les adresses IP pour la sécurité ([déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Cette politique ne couvre pas le reste du blog.
 

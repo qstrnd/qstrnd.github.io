@@ -70,7 +70,9 @@ Apple gestiona las descargas y las compras. Vemos cifras de ventas, pero no nomb
 
 Si envías un correo, tu dirección y tu mensaje se usan para responder y se borran cuando el asunto queda resuelto, salvo que una ley obligue a conservarlos. El proveedor de correo es Proton AG, en Suiza.
 
-Si envías comentarios desde la app, recibimos tu mensaje con la versión de la app, el tipo de dispositivo y la versión del sistema, pero ningún nombre ni dirección. Amazon Web Services EMEA SARL, en Luxemburgo, nos lo reenvía como correo a través de su centro de datos de Fráncfort. Para ello trata tu dirección IP; nosotros no la vemos. Usamos los comentarios solo para mejorar la app y los borramos cuando ya no hacen falta.
+Si envías comentarios desde la app, recibimos tu mensaje, las capturas de pantalla que añadas, la versión de la app, el tipo de dispositivo y la versión del sistema, pero ningún nombre ni dirección. Amazon Web Services EMEA SARL, en Luxemburgo, nos los reenvía a través de su centro de datos de Fráncfort. Usamos los comentarios solo para mejorar la app y los borramos cuando ya no hacen falta. Las capturas se borran a los 30 días.
+
+Para evitar envíos masivos, el servicio cuenta los mensajes durante un día. Para ello guarda tu dirección IP y un identificador aleatorio de la app, ambos solo en forma cifrada (como hash), y los borra en unos días.
 
 Las páginas de /filetransfer/ no usan cookies ni analíticas. Están alojadas en GitHub, que registra las direcciones IP por seguridad ([declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Esta política no cubre el resto del blog.
 

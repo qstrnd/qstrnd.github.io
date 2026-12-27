@@ -68,7 +68,9 @@ Apple handles downloads and purchases. We see sales figures, but no names or pay
 
 If you send an email, your address and message are used to answer it and are deleted when the matter is settled, unless a law requires keeping them. The email provider is Proton AG in Switzerland.
 
-If you send feedback in the app, we receive your message with the app version, device type and system version, but no name or address. Amazon Web Services EMEA SARL in Luxembourg passes it on to us as an email through its data center in Frankfurt. It handles your IP address to do so; we don't see it. We use feedback only to improve the app and delete it when it's no longer needed.
+If you send feedback in the app, we receive your message, the screenshots you add, and the app version, device type and system version, but no name or address. Amazon Web Services EMEA SARL in Luxembourg passes it on to us through its data center in Frankfurt. We use feedback only to improve the app and delete it when it's no longer needed. Screenshots are deleted after 30 days.
+
+To keep out floods of messages, the service counts them for a day. For this it stores your IP address and a random ID of the app, both only in scrambled form, and deletes them within a few days.
 
 The pages under /filetransfer/ use no cookies and no analytics. They are hosted by GitHub, which logs visitors' IP addresses for security ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). This policy doesn't cover the rest of the blog.
 

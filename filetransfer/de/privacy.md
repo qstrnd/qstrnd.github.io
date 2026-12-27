@@ -70,7 +70,9 @@ Downloads und Käufe wickelt Apple ab. Wir sehen Verkaufszahlen, aber keine Name
 
 Schreibst du eine E-Mail, werden deine Adresse und Nachricht für die Antwort verwendet und gelöscht, wenn die Sache erledigt ist, sofern kein Gesetz die Aufbewahrung verlangt. Der E-Mail-Anbieter ist die Proton AG in der Schweiz.
 
-Sendest du Feedback in der App, erhalten wir deine Nachricht mit App-Version, Gerätetyp und Systemversion, aber keinen Namen und keine Adresse. Die Amazon Web Services EMEA SARL in Luxemburg leitet sie über ihr Rechenzentrum in Frankfurt als E-Mail an uns weiter. Dabei verarbeitet sie deine IP-Adresse; wir sehen sie nicht. Wir nutzen Feedback nur, um die App zu verbessern, und löschen es, wenn es nicht mehr gebraucht wird.
+Sendest du Feedback in der App, erhalten wir deine Nachricht, die Screenshots, die du hinzufügst, sowie App-Version, Gerätetyp und Systemversion, aber keinen Namen und keine Adresse. Die Amazon Web Services EMEA SARL in Luxemburg leitet es über ihr Rechenzentrum in Frankfurt an uns weiter. Wir nutzen Feedback nur, um die App zu verbessern, und löschen es, wenn es nicht mehr gebraucht wird. Screenshots werden nach 30 Tagen gelöscht.
+
+Zum Schutz vor massenhaften Nachrichten zählt der Dienst sie einen Tag lang. Dafür speichert er deine IP-Adresse und eine zufällige ID der App, beide nur in verschlüsselter Form (als Hashwert), und löscht sie innerhalb weniger Tage.
 
 Die Seiten unter /filetransfer/ verwenden keine Cookies und keine Analyse. Sie liegen bei GitHub, das IP-Adressen aus Sicherheitsgründen protokolliert ([Datenschutzhinweise von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Für den Rest des Blogs gilt diese Erklärung nicht.
 
