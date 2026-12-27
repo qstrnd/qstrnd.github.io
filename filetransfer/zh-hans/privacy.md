@@ -6,7 +6,7 @@ title: "隐私政策"
 page_title: "FileTransfer 隐私政策"
 description: "FileTransfer 应用使用哪些数据、谁会收到这些数据，以及你依据 GDPR 享有的权利。"
 legal: "法律声明"
-updated: "最后更新：2026 年 12 月 26 日"
+updated: "最后更新：2026 年 12 月 27 日"
 ---
 本隐私政策说明当你使用 FileTransfer 应用时，FileTransfer（“我们”）如何使用和保护你的信息。
 
@@ -70,6 +70,10 @@ Google 的更多信息：[如何使用来自应用的数据](https://policies.go
 
 如果你发来邮件，你的地址和内容会用于回复，并在事情解决后删除，除非法律要求保留。邮件服务商是瑞士的 Proton AG。
 
+如果你在应用中发送反馈，我们会收到你的内容、你添加的截屏，以及应用版本、设备类型和系统版本，但不会收到姓名或地址。位于卢森堡的 Amazon Web Services EMEA SARL 通过其法兰克福数据中心转发给我们。我们仅将反馈用于改进应用，不再需要时即删除。截屏会在 30 天后删除。
+
+为防止大量发送，该服务会按天统计消息数量。为此，它会存储你的 IP 地址和应用的随机 ID，两者都仅以哈希形式保存，并在几天内删除。
+
 /filetransfer/ 下的页面不使用 Cookie，也不做分析。页面托管在 GitHub，它出于安全目的会记录访客的 IP 地址（[GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)）。本政策不涵盖博客的其他部分。
 
 ## 7. 法律依据
@@ -90,7 +94,7 @@ Google、Apple 和 GitHub 可能在美国处理数据。它们依据《欧盟-�
 
 **对于基于合法利益使用你的数据，你可以随时提出反对。**
 
-发一封电子邮件即可。我们没有来自应用本身的数据，因此有关广告的请求也请发送给 Google。
+发一封电子邮件即可。除了你发送的反馈，我们没有来自应用的数据，因此有关广告的请求也请发送给 Google。
 
 ## 10. 儿童隐私
 

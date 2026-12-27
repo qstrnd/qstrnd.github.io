@@ -6,7 +6,7 @@ title: "Politique de confidentialité"
 page_title: "Politique de confidentialité de FileTransfer"
 description: "Quelles données utilise l’app FileTransfer, qui les reçoit et quels sont vos droits selon le RGPD."
 legal: "Mentions légales"
-updated: "Dernière mise à jour : 26 décembre 2026"
+updated: "Dernière mise à jour : 27 décembre 2026"
 ---
 Cette Politique de confidentialité explique comment FileTransfer (« nous » ou « notre ») utilise et protège vos informations lorsque vous utilisez l’app FileTransfer.
 
@@ -70,6 +70,10 @@ Apple gère les téléchargements et les achats. Nous voyons des chiffres de ven
 
 Si vous envoyez un e-mail, votre adresse et votre message servent à vous répondre, puis sont supprimés une fois la question réglée, sauf si la loi oblige à les garder. Le fournisseur d’e-mail est Proton AG, en Suisse.
 
+Si vous envoyez des commentaires depuis l’app, nous recevons votre message, les captures d’écran que vous ajoutez, la version de l’app, le type d’appareil et la version du système, mais ni nom ni adresse. Amazon Web Services EMEA SARL, au Luxembourg, nous les transmet via son centre de données de Francfort. Nous utilisons les commentaires uniquement pour améliorer l’app et les supprimons quand ils ne sont plus utiles. Les captures d’écran sont supprimées après 30 jours.
+
+Pour éviter les envois massifs, le service compte les messages pendant une journée. Pour cela, il enregistre votre adresse IP et un identifiant aléatoire de l’app, tous deux uniquement sous forme brouillée (hachée), et les supprime en quelques jours.
+
 Les pages sous /filetransfer/ n’utilisent ni cookies ni analyse d’audience. Elles sont hébergées par GitHub, qui enregistre les adresses IP pour la sécurité ([déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). Cette politique ne couvre pas le reste du blog.
 
 ## 7. Bases légales
@@ -90,7 +94,7 @@ Vous pouvez demander l’accès à vos données, leur rectification, leur efface
 
 **Vous pouvez vous opposer à tout moment à l’utilisation de vos données fondée sur des intérêts légitimes.**
 
-Un e-mail suffit. Nous n’avons aucune donnée provenant de l’app elle-même ; adressez donc aussi à Google vos demandes sur les pubs.
+Un e-mail suffit. À part les commentaires que vous envoyez, nous n’avons aucune donnée provenant de l’app ; adressez donc aussi à Google vos demandes sur les pubs.
 
 ## 10. Confidentialité des enfants
 
