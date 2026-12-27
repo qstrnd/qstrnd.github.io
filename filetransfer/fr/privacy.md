@@ -29,7 +29,7 @@ Si vous supprimez l’app, ces données sont supprimées. Une clé aléatoire de
 
 **Statistiques d’utilisation.** Pour savoir quelles fonctions sont utilisées, l’app compte des événements comme « photo envoyée » ou « page du navigateur ouverte ». Avec chacun, elle envoie la version de l’app, le type d’appareil (iPhone, iPad ou Mac), l’heure sans les minutes et s’il s’agit de la première fois, ce qu’elle retient sur votre appareil. Aucun identifiant de vous ou de votre appareil n’est inclus : nous ne pouvons donc pas distinguer les personnes. Ce que vous envoyez, les noms et les tailles exactes n’y figurent jamais. Si quelqu’un rejoint depuis un navigateur, seul son système est compté, par exemple Windows.
 
-Notre prestataire est TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Allemagne. Votre adresse IP est nécessaire à la transmission ; selon TelemetryDeck, elle n’est pas enregistrée. Les statistiques sont anonymisées et servent uniquement à améliorer les fonctions de l’app. Elles ne sont jamais utilisées pour la publicité.
+Notre prestataire est TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Allemagne. Votre adresse IP est nécessaire à la transmission ; selon TelemetryDeck, elle n’est pas enregistrée. Les statistiques sont anonymisées et servent uniquement à améliorer les fonctions de l’app. Elles ne sont jamais utilisées pour la publicité. Voir la [politique de confidentialité de TelemetryDeck](https://telemetrydeck.com/privacy/).
 
 ## 2. Partage avec d’autres appareils
 

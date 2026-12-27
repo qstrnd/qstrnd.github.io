@@ -27,7 +27,7 @@ Delete the app, and this data is deleted. A random device key can stay in the sy
 
 **Usage statistics.** To see which features are used, the app counts events such as “sent a photo” or “opened the browser page”. With each it sends the app version, the kind of device (iPhone, iPad or Mac), the hour, and whether it was the first time; it remembers that on your device. No ID of you or your device is included, so we can't tell people apart. What you send, names and exact sizes are never included. When someone joins in a browser, only their system is counted, such as Windows.
 
-Our provider for this is TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany. Your IP address is needed for the transmission; according to TelemetryDeck, it isn't stored. The statistics are anonymized and only help us improve the app's features. They are never used for ads.
+Our provider for this is TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany. Your IP address is needed for the transmission; according to TelemetryDeck, it isn't stored. The statistics are anonymized and only help us improve the app's features. They are never used for ads. See [TelemetryDeck's privacy policy](https://telemetrydeck.com/privacy/).
 
 ## 2. Sharing with Other Devices
 

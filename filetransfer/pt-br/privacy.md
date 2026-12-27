@@ -29,7 +29,7 @@ Ao apagar o app, esses dados são apagados. Uma chave aleatória do dispositivo 
 
 **Estatísticas de uso.** Para saber quais recursos são usados, o app conta eventos como “foto enviada” ou “página do navegador aberta”. Com cada um, ele envia a versão do app, o tipo de dispositivo (iPhone, iPad ou Mac), a hora sem os minutos e se foi a primeira vez, o que ele guarda no seu dispositivo. Nenhum identificador seu ou do dispositivo é incluído, então não podemos distinguir as pessoas. O que você envia, nomes e tamanhos exatos nunca são incluídos. Se alguém entra por um navegador, só o sistema é contado, como Windows.
 
-Nosso fornecedor é a TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Alemanha. Seu endereço IP é necessário para a transmissão; segundo a TelemetryDeck, ele não é armazenado. As estatísticas são anonimizadas e servem apenas para melhorar os recursos do app. Elas nunca são usadas para publicidade.
+Nosso fornecedor é a TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Alemanha. Seu endereço IP é necessário para a transmissão; segundo a TelemetryDeck, ele não é armazenado. As estatísticas são anonimizadas e servem apenas para melhorar os recursos do app. Elas nunca são usadas para publicidade. Veja a [política de privacidade da TelemetryDeck](https://telemetrydeck.com/privacy/).
 
 ## 2. Compartilhamento com outros dispositivos
 
