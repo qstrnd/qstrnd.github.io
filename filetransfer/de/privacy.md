@@ -14,7 +14,7 @@ Diese Datenschutzerklärung beschreibt, wie FileTransfer („wir“, „unser“
 
 ## 1. Welche Daten die App verwendet
 
-FileTransfer braucht kein Konto, und wir verwenden keine Analyse. Was du sendest, geht direkt von Gerät zu Gerät. Wir erhalten es nie.
+FileTransfer braucht kein Konto. Was du sendest, geht direkt von Gerät zu Gerät. Wir erhalten es nie.
 
 Die folgenden Daten speichert die App nur auf deinem Gerät. Wir können sie nicht sehen:
 
@@ -26,6 +26,10 @@ Die folgenden Daten speichert die App nur auf deinem Gerät. Wir können sie nic
 Siri, Kurzbefehle und das Widget können dir die Namen von Geräten anbieten, mit denen du verbunden warst. Dafür gibt die App diese Namen auf deinem Gerät an iOS weiter.
 
 Löschst du die App, werden diese Daten gelöscht. Ein zufälliger Geräteschlüssel kann im Schlüsselbund des Systems bleiben; er sagt nichts über dich aus. Backups deines Geräts können Daten der App enthalten.
+
+**Nutzungsstatistik.** Um zu sehen, welche Funktionen genutzt werden, zählt die App Ereignisse wie „Foto gesendet“ oder „Browserseite geöffnet“. Dazu sendet sie jeweils die App-Version, die Art des Geräts (iPhone, iPad oder Mac), die Stunde und ob es das erste Mal war; das merkt sie sich auf deinem Gerät. Eine Kennung von dir oder deinem Gerät ist nicht dabei, wir können Personen also nicht unterscheiden. Was du sendest, Namen und genaue Größen sind nie enthalten. Tritt jemand im Browser bei, wird nur das System gezählt, zum Beispiel Windows.
+
+Unser Dienstleister dafür ist die TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg. Für die Übertragung wird deine IP-Adresse benötigt; laut TelemetryDeck wird sie nicht gespeichert. Die Statistik ist anonymisiert und dient nur dazu, die Funktionen der App zu verbessern. Für Werbung wird sie nie verwendet.
 
 ## 2. Teilen mit anderen Geräten
 
@@ -80,7 +84,7 @@ Die Seiten unter /filetransfer/ verwenden keine Cookies und keine Analyse. Sie l
 
 - **Einwilligung** (Art. 6 Abs. 1 lit. a DSGVO und § 25 TDDDG bzw. Art. 5 Abs. 3 ePrivacy-Richtlinie): Tracking, personalisierte Werbung und der Zugriff auf dein Gerät dafür. Sie ist freiwillig, und du kannst sie jederzeit für die Zukunft widerrufen.
 - **Vertrag** (Art. 6 Abs. 1 lit. b DSGVO): die Funktionen der App und dein Kauf.
-- **Berechtigte Interessen** (Art. 6 Abs. 1 lit. f DSGVO): nicht personalisierte Werbung, die die kostenlose App finanziert, Fehler beheben, Nachrichten beantworten und diese Website schützen.
+- **Berechtigte Interessen** (Art. 6 Abs. 1 lit. f DSGVO): nicht personalisierte Werbung, die die kostenlose App finanziert, sehen, welche Funktionen genutzt werden, Fehler beheben, Nachrichten beantworten und diese Website schützen.
 
 Du musst keine Daten angeben, und die App funktioniert auch ohne deine Einwilligung vollständig. Es werden keine automatisierten Entscheidungen über dich getroffen.
 
@@ -94,7 +98,7 @@ Du kannst Auskunft über deine Daten, ihre Berichtigung, Löschung oder Übertra
 
 **Du kannst der Verarbeitung aufgrund berechtigter Interessen jederzeit widersprechen.**
 
-Eine E-Mail genügt. Außer Feedback, das du sendest, haben wir keine Daten aus der App; wende dich bei Fragen zur Werbung deshalb auch an Google.
+Eine E-Mail genügt. Außer Feedback, das du sendest, und der Nutzungsstatistik, die sich dir nicht zuordnen lässt, haben wir keine Daten aus der App; wende dich bei Fragen zur Werbung deshalb auch an Google.
 
 ## 10. Datenschutz bei Kindern
 

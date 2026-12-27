@@ -14,7 +14,7 @@ Cette Politique de confidentialité explique comment FileTransfer (« nous » ou
 
 ## 1. Informations utilisées par l’app
 
-FileTransfer ne nécessite pas de compte, et nous n’utilisons pas d’analyse d’audience. Ce que vous envoyez va directement d’un appareil à l’autre. Nous ne le recevons jamais.
+FileTransfer ne nécessite pas de compte. Ce que vous envoyez va directement d’un appareil à l’autre. Nous ne le recevons jamais.
 
 L’app enregistre les données suivantes uniquement sur votre appareil. Nous ne pouvons pas les voir :
 
@@ -26,6 +26,10 @@ L’app enregistre les données suivantes uniquement sur votre appareil. Nous ne
 Siri, Raccourcis et le widget peuvent vous proposer les noms des appareils auxquels vous vous êtes connecté. Pour cela, l’app partage ces noms avec iOS sur votre appareil.
 
 Si vous supprimez l’app, ces données sont supprimées. Une clé aléatoire de l’appareil peut rester dans le trousseau du système ; elle ne dit rien sur vous. Les sauvegardes de votre appareil peuvent contenir les données de l’app.
+
+**Statistiques d’utilisation.** Pour savoir quelles fonctions sont utilisées, l’app compte des événements comme « photo envoyée » ou « page du navigateur ouverte ». Avec chacun, elle envoie la version de l’app, le type d’appareil (iPhone, iPad ou Mac), l’heure sans les minutes et s’il s’agit de la première fois, ce qu’elle retient sur votre appareil. Aucun identifiant de vous ou de votre appareil n’est inclus : nous ne pouvons donc pas distinguer les personnes. Ce que vous envoyez, les noms et les tailles exactes n’y figurent jamais. Si quelqu’un rejoint depuis un navigateur, seul son système est compté, par exemple Windows.
+
+Notre prestataire est TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Allemagne. Votre adresse IP est nécessaire à la transmission ; selon TelemetryDeck, elle n’est pas enregistrée. Les statistiques sont anonymisées et servent uniquement à améliorer les fonctions de l’app. Elles ne sont jamais utilisées pour la publicité.
 
 ## 2. Partage avec d’autres appareils
 
@@ -80,7 +84,7 @@ Les pages sous /filetransfer/ n’utilisent ni cookies ni analyse d’audience. 
 
 - **Consentement** (art. 6, § 1, a du RGPD et art. 5, § 3 de la directive ePrivacy) : le suivi, les pubs personnalisées et l’accès à votre appareil pour cela. Il est facultatif, et vous pouvez le retirer à tout moment pour l’avenir.
 - **Contrat** (art. 6, § 1, b du RGPD) : les fonctions de l’app et votre achat.
-- **Intérêts légitimes** (art. 6, § 1, f du RGPD) : les pubs non personnalisées qui financent l’app gratuite, la correction des erreurs, les réponses aux messages et la sécurité de ce site.
+- **Intérêts légitimes** (art. 6, § 1, f du RGPD) : les pubs non personnalisées qui financent l’app gratuite, la connaissance des fonctions utilisées, la correction des erreurs, les réponses aux messages et la sécurité de ce site.
 
 Vous n’êtes pas obligé de fournir des données, et l’app fonctionne entièrement sans votre consentement. Aucune décision automatisée n’est prise à votre sujet.
 
@@ -94,7 +98,7 @@ Vous pouvez demander l’accès à vos données, leur rectification, leur efface
 
 **Vous pouvez vous opposer à tout moment à l’utilisation de vos données fondée sur des intérêts légitimes.**
 
-Un e-mail suffit. À part les commentaires que vous envoyez, nous n’avons aucune donnée provenant de l’app ; adressez donc aussi à Google vos demandes sur les pubs.
+Un e-mail suffit. À part les commentaires que vous envoyez et les statistiques d’utilisation, qui ne peuvent pas être reliées à vous, nous n’avons aucune donnée provenant de l’app ; adressez donc aussi à Google vos demandes sur les pubs.
 
 ## 10. Confidentialité des enfants
 
