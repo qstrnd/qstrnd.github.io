@@ -12,7 +12,7 @@ This Privacy Policy explains how FileTransfer ("we", "our" or "us") uses and pro
 
 ## 1. Information the App Uses
 
-FileTransfer doesn't require an account, and we don't use analytics. What you send goes directly from device to device. We never receive it.
+FileTransfer doesn't require an account. What you send goes directly from device to device. We never receive it.
 
 The app stores the following data only on your device. We can't see it:
 
@@ -24,6 +24,10 @@ The app stores the following data only on your device. We can't see it:
 Siri, Shortcuts and the widget can offer the names of devices you've connected to. For this, the app shares these names with iOS on your device.
 
 Delete the app, and this data is deleted. A random device key can stay in the system's Keychain; it says nothing about you. Backups of your device can contain the app's data.
+
+**Usage statistics.** To see which features are used, the app counts events such as “sent a photo” or “opened the browser page”. With each it sends the app version, the kind of device (iPhone, iPad or Mac), the hour, and whether it was the first time; it remembers that on your device. No ID of you or your device is included, so we can't tell people apart. What you send, names and exact sizes are never included. When someone joins in a browser, only their system is counted, such as Windows.
+
+Our provider for this is TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany. Your IP address is needed for the transmission; according to TelemetryDeck, it isn't stored. You can turn the statistics off at any time: ⋯ menu › Usage Statistics › Off.
 
 ## 2. Sharing with Other Devices
 
@@ -78,7 +82,7 @@ The pages under /filetransfer/ use no cookies and no analytics. They are hosted 
 
 - **Consent** (Art. 6(1)(a) GDPR and Art. 5(3) ePrivacy Directive, in Germany § 25 TDDDG): tracking, personalized ads and access to your device for them. It's voluntary, and you can withdraw it at any time for the future.
 - **Contract** (Art. 6(1)(b) GDPR): the app's features and your purchase.
-- **Legitimate interests** (Art. 6(1)(f) GDPR): non-personalized ads that pay for the free app, fixing errors, answering messages and keeping this website secure.
+- **Legitimate interests** (Art. 6(1)(f) GDPR): non-personalized ads that pay for the free app, seeing which features are used, fixing errors, answering messages and keeping this website secure.
 
 You don't have to give any data, and the app works fully without your consent. No automated decisions are made about you.
 
@@ -92,7 +96,7 @@ You can ask for access to your data, its correction, deletion or transfer, and f
 
 **You can object at any time to the use of your data based on legitimate interests.**
 
-An email is enough. Apart from feedback you send, we have no data from the app, so please send requests about ads to Google as well.
+An email is enough. Apart from feedback you send, and usage statistics that can't be traced to you, we have no data from the app, so please send requests about ads to Google as well.
 
 ## 10. Children's Privacy
 

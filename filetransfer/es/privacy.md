@@ -14,7 +14,7 @@ Esta Política de privacidad explica cómo FileTransfer («nosotros» o «nuestr
 
 ## 1. Información que usa la app
 
-FileTransfer no requiere una cuenta y no usamos analíticas. Lo que envías va directamente de un dispositivo a otro. Nunca lo recibimos.
+FileTransfer no requiere una cuenta. Lo que envías va directamente de un dispositivo a otro. Nunca lo recibimos.
 
 La app guarda los siguientes datos solo en tu dispositivo. No podemos verlos:
 
@@ -26,6 +26,10 @@ La app guarda los siguientes datos solo en tu dispositivo. No podemos verlos:
 Siri, Atajos y el widget pueden ofrecerte los nombres de los dispositivos a los que te has conectado. Para ello, la app comparte esos nombres con iOS en tu dispositivo.
 
 Si borras la app, estos datos se borran. Una clave aleatoria del dispositivo puede quedar en el llavero del sistema; no dice nada sobre ti. Las copias de seguridad de tu dispositivo pueden contener datos de la app.
+
+**Estadísticas de uso.** Para saber qué funciones se usan, la app cuenta eventos como «foto enviada» o «página del navegador abierta». Con cada uno envía la versión de la app, el tipo de dispositivo (iPhone, iPad o Mac), la hora sin minutos y si fue la primera vez; esto último lo recuerda en tu dispositivo. No incluye ningún identificador tuyo ni de tu dispositivo, así que no podemos distinguir a las personas. Nunca incluye lo que envías, nombres ni tamaños exactos. Si alguien se une desde un navegador, solo se cuenta su sistema, por ejemplo Windows.
+
+Nuestro proveedor para ello es TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Alemania. Tu dirección IP es necesaria para la transmisión; según TelemetryDeck, no se guarda. Puedes desactivar las estadísticas en cualquier momento: menú ⋯ › Estadísticas de uso › Desactivado.
 
 ## 2. Compartir con otros dispositivos
 
@@ -80,7 +84,7 @@ Las páginas de /filetransfer/ no usan cookies ni analíticas. Están alojadas e
 
 - **Consentimiento** (art. 6.1.a RGPD y art. 5.3 de la Directiva sobre privacidad electrónica): rastreo, anuncios personalizados y el acceso a tu dispositivo para ello. Es voluntario y puedes retirarlo en cualquier momento para el futuro.
 - **Contrato** (art. 6.1.b RGPD): las funciones de la app y tu compra.
-- **Intereses legítimos** (art. 6.1.f RGPD): anuncios no personalizados que financian la app gratuita, corregir errores, responder mensajes y proteger este sitio web.
+- **Intereses legítimos** (art. 6.1.f RGPD): anuncios no personalizados que financian la app gratuita, saber qué funciones se usan, corregir errores, responder mensajes y proteger este sitio web.
 
 No tienes que facilitar ningún dato, y la app funciona por completo sin tu consentimiento. No se toman decisiones automatizadas sobre ti.
 
@@ -94,7 +98,7 @@ Puedes pedir acceso a tus datos, su rectificación, supresión o portabilidad, y
 
 **Puedes oponerte en cualquier momento al uso de tus datos basado en intereses legítimos.**
 
-Basta con un correo. Aparte de los comentarios que envíes, no tenemos datos de la app, así que envía también a Google las solicitudes sobre anuncios.
+Basta con un correo. Aparte de los comentarios que envíes y de las estadísticas de uso, que no se pueden relacionar contigo, no tenemos datos de la app, así que envía también a Google las solicitudes sobre anuncios.
 
 ## 10. Privacidad de los menores
 
