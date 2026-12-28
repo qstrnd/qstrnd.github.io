@@ -62,6 +62,15 @@
   const find = document.getElementById('find'), input = document.getElementById('find-input')
   const list = document.getElementById('find-results'), empty = document.getElementById('find-empty')
   let posts
+  // A line of the post around the first word found, or its beginning
+  const excerpt = (content, words, size = 150) => {
+    const lower = content.toLowerCase(), at = Math.min(...words.map(w => lower.indexOf(w)).filter(i => i >= 0))
+    let from = 0
+    if (at !== Infinity && at > size - 30) from = content.indexOf(' ', at - 50) + 1
+    if (from > at) from = at
+    const part = content.slice(from, from + size), more = from + size < content.length
+    return (from ? '…' : '') + (more ? part.replace(/\s+\S*$/, '') + '…' : part)
+  }
   const show = () => {
     const words = input.value.toLowerCase().split(/\s+/).filter(Boolean)
     list.replaceChildren(); empty.textContent = ''
@@ -70,7 +79,7 @@
     for (const p of hits.slice(0, 20)) {
       const li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('strong')
       a.href = p.url; b.textContent = p.title
-      a.append(b, p.snippet); li.append(a); list.append(li)
+      a.append(b, excerpt(p.content, words)); li.append(a); list.append(li)
     }
     if (!hits.length) empty.textContent = `No posts match “${input.value.trim()}”.`
   }
@@ -79,7 +88,11 @@
     if (posts) return
     try {
       const all = await (await fetch(list.dataset.index)).json()
-      posts = all.map(p => ({ ...p, text: [p.title, p.categories, p.tags, p.content].join(' ').toLowerCase() }))
+      posts = all.map(p => {
+        // The file has &amp; and the like in it
+        const content = new DOMParser().parseFromString(p.content || '', 'text/html').body.textContent.replace(/\s+/g, ' ').trim()
+        return { ...p, content, text: [p.title, p.categories, p.tags, content].join(' ').toLowerCase() }
+      })
       show()
     } catch { empty.textContent = 'Search didn’t load. Check your connection and try again.' }
   }
