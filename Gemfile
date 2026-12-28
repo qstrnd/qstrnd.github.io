@@ -2,7 +2,9 @@
 
 source "https://rubygems.org"
 
-gem "jekyll-theme-chirpy", "~> 7.0", ">= 7.0.1"
+# One exact version, so the live site and local builds are the same.
+# After changing it, check the home page, a post and the search.
+gem "jekyll-theme-chirpy", "7.6.0"
 
 group :jekyll_plugins do
   gem "jekyll-redirect-from"
