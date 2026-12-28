@@ -1,0 +1,88 @@
+---
+layout: compress
+---
+{%- assign lang = 'en' -%}{%- assign type = 'cors' -%}
+{%- assign app = site.tabs | where: 'url', '/filetransfer/' | first -%}
+{%- assign shown = site.posts | where_exp: 'p', 'p.hidden != true' -%}
+{%- assign pinned = shown | where: 'pin', true -%}
+{%- assign others = shown | where_exp: 'p', 'p.pin != true' -%}
+{%- assign posts = pinned | concat: others -%}
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#5db9ff">
+  <title>{{ site.title }}</title>
+  {%- capture picture -%}{{ site.social_preview_image | absolute_url }}{%- endcapture %}
+  {%- capture seo %}{% seo title=false %}{% endcapture -%}
+  {%- capture card %}<meta property="og:image" content="{{ picture }}" /><meta name="twitter:card" content="summary_large_image" /><meta property="twitter:image" content="{{ picture }}" />{% endcapture %}
+  {{ seo | replace: '<meta name="twitter:card" content="summary" />', card }}
+  {% include favicons.html %}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{ site.data.origin[type].fontawesome.css }}">
+  {% include blog-head.html %}
+  {% if jekyll.environment == 'production' %}
+    {% if site.pwa.enabled %}<script defer src="{{ '/app.min.js' | relative_url }}?baseurl={{ site.baseurl | default: '' }}&register={{ site.pwa.cache.enabled }}"></script>{% endif %}
+    {% for analytics in site.analytics %}
+      {% assign platform = analytics | first %}
+      {% if site.analytics[platform].id and site.analytics[platform].id != empty %}{% include analytics/{{ platform }}.html %}{% endif %}
+    {% endfor %}
+  {% endif %}
+</head>
+<body class="home">
+  {% include dock.html %}
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="me" src="{{ site.avatar | relative_url }}" width="120" height="120" alt="">
+        <div class="who">
+          <h1>{{ site.title }}</h1>
+          {% if site.tagline %}<p class="tagline"><strong>{{ site.tagline | replace: ' · ', '</strong><span class="dot"> · </span><wbr>' }}</p>{% endif %}
+        </div>
+        <div class="links">
+        {% for entry in site.data.contact %}
+        <a href="{% include contact-url.html entry=entry %}" aria-label="{{ entry.type | replace: 'github', 'GitHub' | replace: 'linkedin', 'LinkedIn' | replace: 'email', 'Email' | replace: 'rss', 'RSS feed' }}"{% unless entry.noblank %} target="_blank" rel="noopener noreferrer"{% endunless %}><i class="{{ entry.icon }}" aria-hidden="true"></i></a>
+        {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <div class="sheet">
+      <section class="wrap posts" aria-label="Posts">
+        {% for post in posts %}
+        <article>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+          <div>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            <p>{{ post.description | default: post.excerpt | markdownify | strip_html | normalize_whitespace | truncatewords: 34, '…' }}</p>
+          </div>
+          <ul>{% for tag in post.tags limit: 3 %}<li><a href="{{ tag | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{{ tag }}</a></li>{% endfor %}</ul>
+        </article>
+        {% endfor %}
+      </section>
+
+      {% if app %}
+      <section class="app">
+        <div class="wrap">
+          <div>
+            <img src="/assets/filetransfer/icon.webp" width="76" height="76" alt="">
+            <h2>FileTransfer</h2>
+            <p>{{ app.description }}</p>
+            <p class="go"><a class="button" href="{{ app.url | relative_url }}">See the app</a>{% unless site.filetransfer.app_store_url %}<span>{{ app.t.soon }}</span>{% endunless %}</p>
+          </div>
+          <div class="phone"><img src="/assets/filetransfer/shots/receivedPhotos.en.webp" width="560" height="1218" alt="{{ app.t.bands[0].alt }}" loading="lazy"></div>
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </main>
+
+  <footer class="foot wrap">
+    <span>© {{ 'now' | date: '%Y' }} {{ site.title }}</span>
+    <span>Built with <a href="https://jekyllrb.com">Jekyll</a> and <a href="https://github.com/cotes2020/jekyll-theme-chirpy">Chirpy</a></span>
+  </footer>
+  {% if site.pwa.enabled %}{% include notification.html lang=lang %}{% endif %}
+</body>
+</html>

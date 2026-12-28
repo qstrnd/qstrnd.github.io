@@ -1,0 +1,14 @@
+{%- comment -%}
+  Replaces Chirpy's top bar. Its scripts stop with an error when these elements
+  are missing, and then the table of contents and the image popups don't work,
+  so they stay here, hidden.
+{%- endcomment -%}
+<div id="topbar-wrapper" hidden>
+  <div id="topbar">
+    <button type="button" id="sidebar-trigger"></button>
+    <div id="topbar-title"></div>
+    <button type="button" id="search-trigger"></button>
+    <search id="search"><input id="search-input" type="search" aria-label="search"></search>
+    <button type="button" id="search-cancel"></button>
+  </div>
+</div>

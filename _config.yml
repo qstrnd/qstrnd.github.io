@@ -11,7 +11,7 @@ timezone: Europe/Berlin
 
 title: Andy Iakovlev
 
-tagline: iOS, Swift, and more
+tagline: Senior software engineer · Notes on what I learn at work and outside it
 
 description: >- 
   A personal blog about Swift, iOS, team leading, and life in general by Andrei "Andy" Iakovlev. 
@@ -110,8 +110,6 @@ pwa:
     deny_paths:
       - "/filetransfer" # The app opens these pages, so they must be current.
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
-
-paginate: 10
 
 # The base URL of your site
 baseurl: ""
