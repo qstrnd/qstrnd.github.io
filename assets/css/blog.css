@@ -1,0 +1,120 @@
+/* The blog's look, on top of Chirpy. The colours are those of the FileTransfer
+   page: day sky, orange evening, pink morning. Glass is only for what floats
+   above the page (tabs, search); what one reads is plain. */
+:root{--ink:#0c1a30;--soft:#4b5870;--line:#dfe5ee;--blue:#0b5fd8;--sky:#5db9ff;--peach:#ffcfae;--top:max(14px,env(safe-area-inset-top,0px));
+--sans:Onest,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+:where(.home,.dock,.find) :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* Glass: a clear middle, a bright rim lit from the upper left. blog.js adds the
+   bent edge in browsers that can do it. */
+.glass{position:relative;border-radius:99px;color:var(--ink);background:#ffffff73;-webkit-backdrop-filter:blur(14px) saturate(1.7);backdrop-filter:blur(14px) saturate(1.7);
+box-shadow:0 8px 28px #0c1a3024,0 1px 3px #0c1a301f}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+box-shadow:inset 1px 1px 1px #fffffff2,inset -1px -1px 1px #ffffffa6,inset 0 0 10px #ffffff80,inset 0 -5px 10px -6px #0c1a3026}
+
+/* Dock */
+.dock{position:fixed;z-index:20;inset:var(--top) 0 auto;display:flex;justify-content:center;gap:8px;padding-inline:12px;font:600 16px/1 var(--sans);pointer-events:none}
+.dock>*{pointer-events:auto}
+.dock-tabs{display:flex;padding:4px}
+.dock-tabs a{display:flex;align-items:center;height:42px;padding-inline:20px;border-radius:99px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.dock-tabs a:hover{background:#ffffff80;color:var(--ink)}
+.dock-tabs a[aria-current]{background:#fffc;box-shadow:0 1px 5px #0c1a3026}
+.dock-search,.dock-me{flex:none;width:50px;height:50px;padding:0;border:0;font-size:17px;cursor:pointer}
+.dock-me img{display:block;width:42px;height:42px;margin:4px;border-radius:50%}
+
+/* Search */
+.find{width:min(640px,100% - 24px);max-height:min(76dvh,640px);margin:var(--top) auto auto;padding:0;border:0;border-radius:27px;overflow:auto;background:#fffffff5;color:var(--ink);font:16px/1.5 var(--sans);box-shadow:0 30px 80px #0c1a3059}
+.find::backdrop{background:#0c1a3040;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.find form{position:sticky;top:0;display:flex;align-items:center;gap:12px;padding:0 8px 0 20px;background:#fff;border-radius:27px}
+.find input{flex:1;min-width:0;height:54px;border:0;outline:0!important;background:none;color:inherit;font:inherit;font-size:17px;-webkit-appearance:none;appearance:none}
+.find button{height:44px;padding-inline:14px;border:0;border-radius:99px;background:none;color:var(--blue);font:600 16px var(--sans);cursor:pointer}
+.find ul{list-style:none;margin:0;padding:0 8px}
+.find li:last-child{margin-bottom:8px}
+.find li a{display:block;padding:12px;border-radius:16px;color:var(--soft);text-decoration:none}
+.find li a:is(:hover,:focus-visible){background:#e9f3ff}
+.find li strong{display:block;color:var(--ink);font-weight:650}
+.find p{margin:0;padding:4px 20px 20px;color:var(--soft)}.find p:empty{display:none}
+
+/* Home */
+.home,.home *{box-sizing:border-box}
+.home{margin:0;background:#fff;color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%;overflow-x:clip}
+.home :is(h1,h2){margin:0;font-weight:750;letter-spacing:-.028em;line-height:1;text-wrap:balance}
+.home p{margin:0;text-wrap:pretty}
+.home img{max-width:100%}
+/* Two rows of app shapes, both from the right. The lower one covers at least 60% of the width;
+   the upper one stops at the middle of the header, so half of the bar stays clear */
+.hero{position:relative;overflow-x:clip;padding-top:148px;background:linear-gradient(100deg,#a4efff,#5fc0ff 38%,#2a7bff) 0 0/100% 148px no-repeat}
+.hero::before,.hero::after{content:"";position:absolute;background:url(../img/apps.svg) 100% 0 repeat-x}
+.hero::before{top:0;right:-40px;width:calc(50% + 40px);width:round(down,50% + 40px,106px);height:70px;background-position:right -424px bottom 0}
+.hero::after{top:76px;right:13px;width:60%;width:round(up,60%,106px);height:72px}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:end;gap:14px 20px;margin-top:-40px}
+.me{display:block;width:120px;height:120px;border:5px solid #fff;border-radius:30px;background:#fff}
+.home h1{font-size:clamp(28px,3.2vw,38px);line-height:1.1;letter-spacing:-.04em}
+.tagline{padding-top:3px;color:var(--soft);text-wrap:balance}
+.tagline strong{font-weight:500}
+.links{display:flex;gap:10px;margin-left:auto}
+@media(max-width:1040px){.who{width:100%}.links{margin:0}}
+.links a{background:#e9f3ff;color:var(--ink);border-radius:99px;display:grid;place-items:center;width:52px;height:52px;font-size:20px;text-decoration:none}
+@media(hover:hover){.links a,.dock-search{transition:transform .25s cubic-bezier(.3,1.6,.5,1)}.links a:hover,.dock-search:hover{transform:scale(1.08)}}
+
+.posts{padding-block:clamp(20px,3.5vw,48px) clamp(48px,7vw,96px)}
+.posts article{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr) 170px;gap:8px 32px;padding-block:clamp(28px,3.4vw,44px)}
+.posts article+article{border-top:1px solid var(--line)}
+.posts time{padding-top:9px;color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
+.posts h2{font-size:clamp(27px,3.3vw,42px);line-height:1.08}
+.posts h2 a{color:inherit;text-decoration:none}
+.posts h2 a::before{content:"";position:absolute;inset:0}
+.posts article:hover h2{color:var(--blue)}
+.posts p{max-width:36em;padding-top:14px;color:var(--soft)}
+.posts ul{list-style:none;display:flex;flex-wrap:wrap;align-content:start;justify-content:end;gap:2px 14px;margin:0;padding:7px 0 0;font-size:15px}
+.posts li a{position:relative;display:block;padding-block:4px;color:var(--blue);text-decoration:none}
+.posts li a:hover{text-decoration:underline;text-underline-offset:3px}
+
+.app{background:var(--peach);overflow:hidden}
+.app .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(28px,6vw,90px)}
+.app .wrap>div:first-child{padding-block:clamp(48px,7vw,96px)}
+.app h2{padding-block:20px 16px;font-size:clamp(38px,5.4vw,68px)}
+.app p{max-width:29em;font-size:clamp(17px,1.5vw,19px)}
+.app div>img[width="76"]{display:block;border-radius:18px}
+.app .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-top:28px;font-size:16px}
+.button{padding:13px 24px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
+.button:hover{background:#1c3763}
+.phone{align-self:end;height:clamp(340px,40vw,500px);display:flex;justify-content:center}
+.phone img{align-self:start;width:min(300px,100%);height:auto;border:9px solid var(--ink);border-radius:50px;box-shadow:0 30px 60px #7a2f2440}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:28px 40px;font-size:15px;color:var(--soft)}
+.foot a{color:inherit;text-underline-offset:3px}
+
+/* Chirpy's "new version" message, without Bootstrap's styles on this page */
+.home .toast{position:fixed;z-index:30;right:16px;bottom:16px;display:none;width:min(340px,100% - 32px);padding:16px 18px;border-radius:22px;background:#fff;box-shadow:0 20px 60px #0c1a3047}
+.home .toast.show{display:block}.home .toast .btn-close{display:none}
+.home .toast button{height:44px;margin-top:10px;padding-inline:20px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:600 15px var(--sans)}
+
+@media(max-width:860px){
+  .posts article{grid-template-columns:minmax(0,1fr)}.posts time{padding:0}.posts ul{justify-content:start;padding:6px 0 0}
+}
+@media(max-width:620px){
+  .dock{gap:6px;padding-inline:10px;font-size:15px}.dock-tabs{flex:1;max-width:340px}.dock-tabs a{flex:auto;justify-content:center;padding-inline:8px}
+  .hero::after{width:calc(100% - 13px)}
+  .tagline{font-size:16px}
+  .tagline .dot{display:block;height:0;overflow:hidden}
+  .hero .wrap{margin-top:-46px}
+  .app .wrap{grid-template-columns:minmax(0,1fr);gap:0}.app .wrap>div:first-child{padding-bottom:36px}.phone{height:380px}
+}
+
+/* Chirpy's pages: posts, tags, categories */
+html[data-mode]{--heading-color:var(--ink);--text-color:#26334a;--text-muted-color:#5a667c;--link-color:var(--blue);--toc-highlight:var(--blue);--main-border-color:var(--line)}
+body:not(.home){font-family:var(--sans)}
+body:not(.home) :is(h1,h2,h3,h4,h5,.label,.post-tail-wrapper,.panel-heading,#toc-popup-content){font-family:var(--sans)!important}
+body:not(.home) main :is(h1,h2,h3){font-weight:700;letter-spacing:-.025em}
+main article>header h1{font-size:clamp(2.1rem,5vw,3.25rem);line-height:1.05;letter-spacing:-.035em!important;text-wrap:balance}
+#main-wrapper{margin-left:0!important}
+#main-wrapper>.container{padding-top:calc(var(--top) + 74px)}
+#toc-popup{left:0!important}#toc-popup a{font-family:inherit}
+#back-to-top{right:max(16px,(100vw - 1240px)/2)!important}
+@media(min-width:1200px){#toc-wrapper{top:76px!important;max-height:calc(100vh - 90px)!important}#toc-wrapper::before,.toc-border-cover{display:none!important}.access:only-child{top:90px!important}}
+/* Below that width a post's own bar with its contents sticks to the top, so the dock scrolls away */
+@media(max-width:1199px){body:has(#toc-bar) .dock{position:absolute}}
+
+@media(prefers-reduced-transparency:reduce){.glass{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none!important}}
+@media(prefers-reduced-motion:reduce){.links a,.dock-search{transition:none}}

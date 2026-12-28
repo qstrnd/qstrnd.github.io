@@ -1,0 +1,7 @@
+{%- comment -%} The address for one entry of _data/contact.yml, as in Chirpy's sidebar. {%- endcomment -%}
+{%- case include.entry.type -%}
+  {%- when 'github', 'twitter' -%}https://{{ include.entry.type }}.com/{{ site[include.entry.type].username }}
+  {%- when 'email' -%}{%- assign m = site.social.email | split: '@' -%}javascript:void(location.href='mailto:'+['{{ m[0] }}','{{ m[1] }}'].join('@'))
+  {%- when 'rss' -%}{{ '/feed.xml' | relative_url }}
+  {%- else -%}{{ include.entry.url }}
+{%- endcase -%}
