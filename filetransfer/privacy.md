@@ -6,7 +6,7 @@ title: Privacy Policy
 page_title: Privacy Policy for FileTransfer
 description: What data the FileTransfer app uses, who receives it, and your rights under the GDPR.
 legal: Legal notice
-updated: "Last updated: 27 December 2026"
+updated: "Last updated: 28 December 2026"
 ---
 This Privacy Policy explains how FileTransfer ("we", "our" or "us") uses and protects your information when you use the FileTransfer app.
 
@@ -27,7 +27,9 @@ Delete the app, and this data is deleted. A random device key can stay in the sy
 
 **Usage statistics.** To see which features are used, the app counts events such as “sent a photo” or “opened the browser page”. With each it sends the app version, the kind of device (iPhone, iPad or Mac), the hour, and whether it was the first time; it remembers that on your device. No ID of you or your device is included, so we can't tell people apart. What you send, names and exact sizes are never included. When someone joins in a browser, only their system is counted, such as Windows.
 
-Our provider for this is TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany. Your IP address is needed for the transmission; according to TelemetryDeck, it isn't stored. The statistics are anonymized and only help us improve the app's features. They are never used for ads. See [TelemetryDeck's privacy policy](https://telemetrydeck.com/privacy/).
+Our provider for this is TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany. Your IP address is needed for the transmission; according to TelemetryDeck, it isn't stored. The statistics are anonymized. We use them only to improve the app's features, never for ads. TelemetryDeck also combines data from many apps for its own analyses, for example of device types and system versions, and may share these with partners. See [TelemetryDeck's privacy policy](https://telemetrydeck.com/privacy/).
+
+You can turn this on or off at any time in the app's menu under Permissions, with the switch “Anonymous Usage Data”. In most countries of the EU and the EEA it's off until you turn it on. This depends on the region set on your device when the app first opens. While it's off, nothing is counted, and anything not sent yet is deleted from your device.
 
 ## 2. Sharing with Other Devices
 
@@ -80,7 +82,7 @@ The pages under /filetransfer/ use no cookies and no analytics. They are hosted 
 
 ## 7. Legal Bases
 
-- **Consent** (Art. 6(1)(a) GDPR and Art. 5(3) ePrivacy Directive, in Germany § 25 TDDDG): tracking, personalized ads and access to your device for them. It's voluntary, and you can withdraw it at any time for the future.
+- **Consent** (Art. 6(1)(a) GDPR and Art. 5(3) ePrivacy Directive, in Germany § 25 TDDDG): tracking, personalized ads and access to your device for them, and usage statistics where the switch starts off. It's voluntary, and you can withdraw it at any time for the future.
 - **Contract** (Art. 6(1)(b) GDPR): the app's features and your purchase.
 - **Legitimate interests** (Art. 6(1)(f) GDPR): non-personalized ads that pay for the free app, seeing which features are used, fixing errors, answering messages and keeping this website secure.
 
