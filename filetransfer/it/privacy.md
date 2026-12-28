@@ -6,7 +6,7 @@ title: "Informativa sulla privacy"
 page_title: "Informativa sulla privacy di FileTransfer"
 description: "Quali dati usa l’app FileTransfer, chi li riceve e quali diritti hai secondo il GDPR."
 legal: "Note legali"
-updated: "Ultimo aggiornamento: 27 dicembre 2026"
+updated: "Ultimo aggiornamento: 28 dicembre 2026"
 ---
 Questa Informativa sulla privacy spiega come FileTransfer (“noi” o “nostro”) usa e protegge le tue informazioni quando utilizzi l’app FileTransfer.
 
@@ -29,7 +29,9 @@ Se elimini l’app, questi dati vengono eliminati. Una chiave casuale del dispos
 
 **Statistiche di utilizzo.** Per capire quali funzioni vengono usate, l’app conta eventi come «foto inviata» o «pagina del browser aperta». Con ciascuno invia la versione dell’app, il tipo di dispositivo (iPhone, iPad o Mac), l’ora senza i minuti e se era la prima volta, cosa che ricorda sul tuo dispositivo. Non è incluso alcun identificativo tuo o del dispositivo, quindi non possiamo distinguere le persone. Ciò che invii, i nomi e le dimensioni esatte non sono mai inclusi. Se qualcuno si unisce da un browser, viene contato solo il suo sistema, ad esempio Windows.
 
-Il nostro fornitore è TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germania. Il tuo indirizzo IP è necessario per la trasmissione; secondo TelemetryDeck non viene conservato. Le statistiche sono anonimizzate e servono solo a migliorare le funzioni dell’app. Non vengono mai usate per la pubblicità. Consulta l’[informativa sulla privacy di TelemetryDeck](https://telemetrydeck.com/privacy/).
+Il nostro fornitore è TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germania. Il tuo indirizzo IP è necessario per la trasmissione; secondo TelemetryDeck non viene conservato. Le statistiche sono anonimizzate. Le usiamo solo per migliorare le funzioni dell’app, mai per la pubblicità. TelemetryDeck inoltre combina i dati di molte app per le proprie analisi, ad esempio sui tipi di dispositivo e sulle versioni del sistema, e può condividerle con i partner. Consulta l’[informativa sulla privacy di TelemetryDeck](https://telemetrydeck.com/privacy/).
+
+Puoi attivare o disattivare questa funzione in qualsiasi momento nel menu dell’app, in «Autorizzazioni», con l’interruttore «Dati di utilizzo anonimi». Nella maggior parte dei Paesi dell’UE e del SEE è disattivato finché non lo attivi. Dipende dalla regione impostata sul tuo dispositivo alla prima apertura dell’app. Finché è disattivato, non viene contato nulla e ciò che non è ancora stato inviato viene eliminato dal tuo dispositivo.
 
 ## 2. Condivisione con altri dispositivi
 
@@ -82,7 +84,7 @@ Le pagine sotto /filetransfer/ non usano cookie né analisi. Sono ospitate da Gi
 
 ## 7. Basi giuridiche
 
-- **Consenso** (art. 6, par. 1, lett. a GDPR e art. 5, par. 3 direttiva ePrivacy): tracciamento, annunci personalizzati e accesso al tuo dispositivo a questo scopo. È facoltativo e puoi revocarlo in qualsiasi momento per il futuro.
+- **Consenso** (art. 6, par. 1, lett. a GDPR e art. 5, par. 3 direttiva ePrivacy): tracciamento, annunci personalizzati e accesso al tuo dispositivo a questo scopo, nonché le statistiche di utilizzo dove l’interruttore è inizialmente disattivato. È facoltativo e puoi revocarlo in qualsiasi momento per il futuro.
 - **Contratto** (art. 6, par. 1, lett. b GDPR): le funzioni dell’app e il tuo acquisto.
 - **Interessi legittimi** (art. 6, par. 1, lett. f GDPR): annunci non personalizzati che finanziano l’app gratuita, capire quali funzioni vengono usate, correzione degli errori, risposta ai messaggi e sicurezza di questo sito.
 
