@@ -109,6 +109,7 @@ pwa:
     # shares the same domain name as the current website.
     deny_paths:
       - "/filetransfer" # The app opens these pages, so they must be current.
+      - "/assets/resume" # Always download the current one.
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 # The base URL of your site

@@ -1,6 +1,8 @@
 ---
 title: Résumé
-redirect_to: "https://drive.proton.me/urls/A4Y493VZVC#98dDNvhDHphZ"
+# The tab downloads this file; /resume/ opens it
+download: /assets/resume/Andrei-Iakovlev-Resume.pdf
+redirect_to: /assets/resume/Andrei-Iakovlev-Resume.pdf
 icon: fas fa-id-badge
 order: 0
 ---
