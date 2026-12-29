@@ -10,7 +10,7 @@ t:
   lead: "FileTransfer 让 iPhone、iPad 和 Mac 直接相连。无需账户，无需联网，也不用数据线。"
   soon: "即将登陆 App Store"
   store: "在 App Store 下载"
-  beta: "通过 TestFlight 试用测试版"
+  beta: "加入公开测试"
   needs: "需要 iOS 26、iPadOS 26 或 macOS 26。"
   play: "播放"
   pause: "暂停"

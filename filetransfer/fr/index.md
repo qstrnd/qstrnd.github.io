@@ -10,7 +10,7 @@ t:
   lead: "FileTransfer relie directement iPhone, iPad et Mac. Sans compte, sans internet et sans câble."
   soon: "Bientôt sur l’App Store"
   store: "Télécharger dans l’App Store"
-  beta: "Essayer la bêta avec TestFlight"
+  beta: "Essayer la bêta publique"
   needs: "Nécessite iOS 26, iPadOS 26 ou macOS 26."
   play: "Lecture"
   pause: "Pause"

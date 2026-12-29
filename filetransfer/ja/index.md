@@ -10,7 +10,7 @@ t:
   lead: "FileTransferはiPhone、iPad、Macを直接つなぎます。アカウントもインターネットもケーブルもいりません。"
   soon: "App Storeで近日公開"
   store: "App Storeで入手"
-  beta: "TestFlightでベータ版を試す"
+  beta: "パブリックベータに参加"
   needs: "iOS 26、iPadOS 26、macOS 26が必要です。"
   play: "再生"
   pause: "一時停止"
