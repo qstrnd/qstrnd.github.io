@@ -10,7 +10,7 @@ t:
   lead: "FileTransfer는 iPhone, iPad, Mac을 직접 연결합니다. 계정도, 인터넷도, 케이블도 필요 없습니다."
   soon: "App Store 출시 예정"
   store: "App Store에서 받기"
-  beta: "TestFlight로 베타 써 보기"
+  beta: "공개 베타 참여하기"
   needs: "iOS 26, iPadOS 26 또는 macOS 26이 필요합니다."
   play: "재생"
   pause: "일시 정지"

@@ -123,8 +123,8 @@ plugins:
 filetransfer:
   # The App Store page. Until it's set, the page says "Coming soon".
   app_store_url:
-  # The public TestFlight link, once Apple has approved a build for it.
-  beta_url:
+  # The public TestFlight link.
+  beta_url: https://testflight.apple.com/join/fJnH8jBv
   # Street, postal code and town for the legal notice (Impressum, § 5 DDG) and
   # the privacy policy.
   postal_address:
