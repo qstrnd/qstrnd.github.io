@@ -15,7 +15,7 @@ t:
   play: "Riproduci"
   pause: "Pausa"
   private_title: "Ciò che invii resta tra i tuoi dispositivi"
-  private_text: "Va direttamente da un dispositivo all’altro e non passa mai da un server. I trasferimenti tra due app sono cifrati."
+  private_text: "Va direttamente da un dispositivo all’altro e non passa mai da un server. I trasferimenti tra due app possono essere cifrati."
   privacy: "Informativa sulla privacy"
   feedback_title: "Domande o commenti?"
   feedback_text: "Scrivimi che cosa non ha funzionato o che cosa manca."

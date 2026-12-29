@@ -15,7 +15,7 @@ t:
   play: "Abspielen"
   pause: "Pause"
   private_title: "Was du sendest, bleibt zwischen deinen Geräten"
-  private_text: "Es geht direkt von einem Gerät zum anderen und nie über einen Server. Übertragungen zwischen zwei Apps sind verschlüsselt."
+  private_text: "Es geht direkt von einem Gerät zum anderen und nie über einen Server. Übertragungen zwischen zwei Apps lassen sich verschlüsseln."
   privacy: "Datenschutzerklärung"
   feedback_title: "Fragen oder Feedback?"
   feedback_text: "Schreib mir, was nicht geklappt hat oder was fehlt."

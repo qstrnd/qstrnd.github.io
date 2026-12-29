@@ -6,7 +6,7 @@ title: Privacy Policy
 page_title: Privacy Policy for FileTransfer
 description: What data the FileTransfer app uses, who receives it, and your rights under the GDPR.
 legal: Legal notice
-updated: "Last updated: 28 December 2026"
+updated: "Last updated: 29 December 2026"
 ---
 This Privacy Policy explains how FileTransfer ("we", "our" or "us") uses and protects your information when you use the FileTransfer app.
 
@@ -33,7 +33,7 @@ You can turn this on or off at any time in the app's menu under Permissions, wit
 
 ## 2. Sharing with Other Devices
 
-While the app is open, devices nearby see your emoji and name. A device you connect to receives what you send and keeps it; it can't be called back. Transfers between two apps are encrypted.
+While the app is open, devices nearby see your emoji and name. A device you connect to receives what you send and keeps it; it can't be called back. Texts between two apps are always encrypted, and so is everything sent without a shared Wi-Fi. Photos and files sent over a shared Wi-Fi are only encrypted if one of the two devices has **Encrypt Files** turned on in the ⋯ menu; it is off at first. While it is off, others on that Wi-Fi could read them, so turn it on in networks you don't trust.
 
 If you turn on browser access, others on your Wi-Fi can join with your code. This connection is **not encrypted**, so use it only on networks you trust. The app shows you the visitor's browser type and device name. The page sets one cookie, which it needs to keep the visitor connected, until the browser is closed.
 

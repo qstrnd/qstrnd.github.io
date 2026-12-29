@@ -15,7 +15,7 @@ t:
   play: "播放"
   pause: "暂停"
   private_title: "你发送的内容只在你的设备之间"
-  private_text: "内容从一台设备直接传到另一台，从不经过服务器。应用之间的传输经过加密。"
+  private_text: "内容从一台设备直接传到另一台，从不经过服务器。应用之间的传输可以加密。"
   privacy: "隐私政策"
   feedback_title: "有问题或建议？"
   feedback_text: "告诉我哪里出了问题，或者还缺什么。"

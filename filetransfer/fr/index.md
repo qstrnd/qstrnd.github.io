@@ -15,7 +15,7 @@ t:
   play: "Lecture"
   pause: "Pause"
   private_title: "Ce que vous envoyez reste entre vos appareils"
-  private_text: "Tout va directement d’un appareil à l’autre, sans jamais passer par un serveur. Les transferts entre deux apps sont chiffrés."
+  private_text: "Tout va directement d’un appareil à l’autre, sans jamais passer par un serveur. Les transferts entre deux apps peuvent être chiffrés."
   privacy: "Politique de confidentialité"
   feedback_title: "Une question ou une remarque ?"
   feedback_text: "Dites-moi ce qui n’a pas marché ou ce qui manque."
