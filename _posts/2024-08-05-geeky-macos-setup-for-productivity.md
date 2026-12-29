@@ -58,7 +58,7 @@ My current shortcuts, each starting with `⌃` + `⌥` + `⌘` (`Control` + `Opt
 > As of March 2025, I updated my approach, and now every persistent app on my Dock is split into triplets. The first triplet is associated with the column of keys Y, H, N, the second with U, J, M, and so on. I borrowed VIM’s notion that the keys H, J, K, and L are the ones closest to the resting position of one’s fingers on the keyboard, which makes them fast to access. Another thing I like is that since the keys are now associated with a specific position in the Dock, I can easily swap out apps if needed without having to create a new semantic shortcut that might be hard to coin or type. The full shortcut still comprises `⌃` + `⌥` + `⌘`.
 {: .prompt-info }
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/updated-dock.png)
+![macOS Dock with the shortcut key of each app written above its icon](assets/posts/geeky-macos-setup-for-productivity/img/updated-dock.png)
 *My Dock and the corresponding keys to open each application*
 
 
@@ -135,7 +135,7 @@ I used [Magnet](https://magnet.crowdcafe.com/) for a long time but then I decide
 
 I rarely use the others but I do when I need to fit more than two apps on the screen. An example of such a situation: I code (VS Code), I read the guide (Browser or Books), and I want to see the result (Browser with a local build of my project).
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/layout.png)
+![VS Code on the left half of the screen and two browser windows stacked on the right](assets/posts/geeky-macos-setup-for-productivity/img/layout.png)
 *My layout of three applications fitting on the same screen*
 
 I never use Full-screen Mode except for movies and videos that I really want to focus on. I just maximize the window I need. The reasoning stays the same: I try to escape additional desktops for simpler navigation.
@@ -146,7 +146,7 @@ Another staple feature, and one I am so deeply surprised to see many people are 
 
 I've been using Raycast's built-in [Clipboard History](https://manual.raycast.com/core) since it's free and it works perfectly for me. To use it, I type `⇧` + `⌘` + `V` (`Shift` + `Command` + `V`). It can work with different kinds of data (not only text-based), has previews (for example, for copied color names, images, or web articles), and stores your data for up to three months in the free-tier Raycast version.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/clipboard.png)
+![Raycast Clipboard History with a list of copied items and a link preview](assets/posts/geeky-macos-setup-for-productivity/img/clipboard.png)
 *A piece of my current clipboard history*
 
 There are, however, some features that I miss from my beloved [Paste](https://pasteapp.io/). It has unlimited storage, cloud sync, categories, special titles for the content you save, and so on. You can use it not only as a clipboard but as a separate database: for your code snippets, common text that you repeat in your communication, and more. The only downside is that it's kind of pricey, and at some point, I decided to stick to a more affordable solution.
@@ -171,7 +171,7 @@ And there’s another thing: folders! You can put any folder for quick access to
 
 I prefer the Dock on the left side, but I temporarily put it on the bottom to take this screenshot. I don’t use groups strictly as you can see, but it just helps my eyes to find the needed app quicker.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/dock.png)
+![macOS Dock with apps separated into groups by spacers](assets/posts/geeky-macos-setup-for-productivity/img/dock.png)
 *My Dock*
 
 I already mentioned it and I’ll repeat: whenever I can, I launch/switch to apps and search for files with either shortcuts or Raycast. But I still love the Dock to be present and never hide it (except for full screen).
@@ -184,7 +184,7 @@ As we work, we produce a lot of artifacts: downloaded images and documents, code
 
 I love [Hazel](https://www.noodlesoft.com/) to add some very basic automation rules to the very basic Downloads & Desktop folders. They're simple: delete the files that are there for more than a month and I haven't opened them for the same period; gather all downloaded documents of different kinds to my iCloud Documents folder; move all screenshots to my Screenshots folder. Also, I have my Trash automatically cleaned of files that are older than a month. Some people use it for more strict categorization of their files, but as of now, I don't have such a need.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/hazel.png)
+![Hazel rule that moves old unused files from Downloads to the Trash](assets/posts/geeky-macos-setup-for-productivity/img/hazel.png)
 *My rules in Hazel app*
 
 I should also mention that the app is not free, but it's a one-time purchase and I think it's worth it. If you decide to give it a try and would like to import my rules to start with, you can download them [here](https://drive.proton.me/urls/GN9AVWRFK8#u3x1Hc9EvnKf).
@@ -193,7 +193,7 @@ I should also mention that the app is not free, but it's a one-time purchase and
 
 I use the free [AppCleaner](https://freemacsoft.net/appcleaner/). Whenever I want to delete an app from my Mac, I don't just move the app icon to the Trash folder, but drag and drop it to this cleaner. It tries to find caches and other leftovers from the app you're about to delete, as you can see in the screenshot below. So it makes your uninstallation cleaner!
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/appCleaner.png)
+![AppCleaner listing 10 Parallels Desktop files to remove](assets/posts/geeky-macos-setup-for-productivity/img/appCleaner.png)
 *Attempting to delete Parallels (just for example!)*
 
 There's also a famous app called [CleanMyMac](https://cleanmymac.com/) which you can use to delete apps and do more. But to me, it's a little overpriced since it requires a subscription.
@@ -202,17 +202,17 @@ There's also a famous app called [CleanMyMac](https://cleanmymac.com/) which you
 
 I have to admit, I still haven't dealt with the infamous [Mac System Data is large](https://discussions.apple.com/thread/253667048?sortBy=rank) problem completely. It's a pain, especially for developers, since our work involves involuntary production of many caches, logs, and other data that may be there but in fact is not needed.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/storageSettings.png)
+![macOS Storage settings showing how much space System Data takes](assets/posts/geeky-macos-setup-for-productivity/img/storageSettings.png)
 *My storage. As you see, there's a lot of system data*
 
 I do use the possibilities of the native Settings app, but in practice, it rarely helps. There are other tools that allow more granular control, one of them is [DaisyDisk](https://daisydiskapp.com/). I use it to locate the heaviest folders and occasionally delete them if I'm sure it's safe. The app is not free, but it's a one-time purchase.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/daisyDisk.png)
+![DaisyDisk chart of the largest folders in the Library folder](assets/posts/geeky-macos-setup-for-productivity/img/daisyDisk.png)
 *DaisyDisk comes in! You can already see that System Data mostly consists of caches*
 
 I also use [DevCleaner](https://github.com/vashpan/xcode-dev-cleaner) which is a free tool for iOS developers. You can use it to clean simulators (very handy!), derived data, old archives, docs, and logs.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/devCleaner.png)
+![DevCleaner listing Xcode device support files and other caches to clean](assets/posts/geeky-macos-setup-for-productivity/img/devCleaner.png)
 *DevCleaner*
 
 ## Command Line
@@ -235,7 +235,7 @@ Learn some shortcuts to navigate to the beginning or end of the line and to jump
 
 I use [iTerm](https://iterm2.com/features.html) almost for historical reasons. Probably the features that made me switch from the default Terminal app are full 24-bit and 256-color mode and more advanced abilities to split panes. I just advise checking their website to see if there are any features you would miss in the default app.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/terminal.png)
+![iTerm window split into two panes](assets/posts/geeky-macos-setup-for-productivity/img/terminal.png)
 *iTerm*
 
 #### Appearance
@@ -288,7 +288,7 @@ It shows that my most used command is `gst`, which is an alias for `git status`.
 
 Sometimes, especially when an alias is not your own, it may be hard to remember. That's why I use the `alias-finder` plugin that mildly reminds me of the existing aliases that shorten the command I have just entered.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/terminalStatus.png)
+![Terminal showing alias hints above the output of git status](assets/posts/geeky-macos-setup-for-productivity/img/terminalStatus.png)
 *I've typed **git status** and got a hint at my **gst** alias*
 
 #### Scripts 
@@ -488,7 +488,7 @@ There are other extensions that I like a lot and use daily. I'll describe them a
 | [Pin Unpin Tab](https://addons.mozilla.org/en-US/firefox/addon/pinunpin-tab/) | Quickly pin or unpin tabs in the browser. I use `⌥` + `P` (`Option` + `P`) to toggle it |
 | [Close Other Tabs Button](https://addons.mozilla.org/en-US/firefox/addon/close-other-tabs-button/) | Adds a button to close all other tabs except the current one. I miss `⌥` + `⌘` + `W` (`Option` + `Command` + `W`) from Safari |
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/bonjourr.png)
+![Bonjourr start page with a clock, the weather and bookmarks](assets/posts/geeky-macos-setup-for-productivity/img/bonjourr.png)
 *Bonjourr as my Startup Page*
 
 And in case you wonder what theme I use, it's called [Firefox Alpenglow](https://addons.mozilla.org/en-US/firefox/addon/firefox-alpenglow/).
@@ -497,7 +497,7 @@ And in case you wonder what theme I use, it's called [Firefox Alpenglow](https:/
 
 Yes, this Vim-like extension. I want to say more about it. It's the reason why I highly reduced the usage of the trackpad. I use it to switch between tabs, navigate inside the page, open bookmarks, and so on. Below is a demo of one of its functions that highlights links on the webpage and allows you to navigate to the link by pressing the corresponding keys.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/vimium.png)
+![Vimium letter hints next to every link on a web page](assets/posts/geeky-macos-setup-for-productivity/img/vimium.png)
 *Vimium extension mode after pressing **f** on a webpage*
 
 ## Miscellaneous 
@@ -520,7 +520,7 @@ If you feel your Menu Bar is a little cluttered, you can explore the [Bartender]
 
 I use Notion as my note-taking app, but sometimes there's the need to make and show notes in some lighter shape. That's where Raycast's built-in Floating Notes come in handy, which I invoke with - `⌃` + `⌘` + `N` (`Control` + `Command` + `N`). I use it for words that I jot down while watching a movie in a foreign language, some thoughts not to forget later, or even meeting notes when I share my screen and don't want to accidentally show my other notes since they may be private. Here's how it looks right now, for example:
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/floatingNotes.png)
+![Translucent note floating over the macOS desktop](assets/posts/geeky-macos-setup-for-productivity/img/floatingNotes.png)
 *Floating Notes*
 
 Apple's Quick Notes are good as well, but I don't use them since they appeared after I learned about Floating Notes.
@@ -529,10 +529,10 @@ Apple's Quick Notes are good as well, but I don't use them since they appeared a
 
 I do have to mention it! I think my Mac's screen is big enough to fit more text and elements, so I go to the Display settings and enable higher resolution (under More Space). Here you can compare it and decide what's better for you:
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/lessSpace.png)
+![Mac screen at the Default display scaling, with three app windows](assets/posts/geeky-macos-setup-for-productivity/img/lessSpace.png)
 *Default Space*  
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/moreSpace.png)
+![The same windows at the More Space display scaling, with more room for each](assets/posts/geeky-macos-setup-for-productivity/img/moreSpace.png)
 *More Space*
 
 ### Keyboard Input Source
@@ -543,14 +543,14 @@ For Russian-speaking users, it can be convenient to use apps like [Punto Switche
 
 If you need to manage multiple installations of Xcode (which can be common at work), there's a nice app called [Xcodes](https://github.com/XcodesOrg/XcodesApp). You can install and remove different versions and control when to update.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/xcodes.png)
+![Xcodes app with a list of Xcode versions to install or open](assets/posts/geeky-macos-setup-for-productivity/img/xcodes.png)
 *Xcodes*  
 
 ### WWDC
 
 You can access WWDC videos with Apple's official [website](https://developer.apple.com/videos/all-videos/) or [app](https://apps.apple.com/us/app/apple-developer/id640199958), but I'd recommend using this unofficial [WWDC app](https://github.com/insidegui/WWDC). It has a really nice search, the ability to make a watch list, bookmark sessions, and add notes to them.
 
-![img-description](assets/posts/geeky-macos-setup-for-productivity/img/wwdc.png)
+![Unofficial WWDC app playing the session Demystify SwiftUI performance](assets/posts/geeky-macos-setup-for-productivity/img/wwdc.png)
 *Unofficial WWDC app*
 
 ### Currency Conversion

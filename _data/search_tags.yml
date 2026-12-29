@@ -1,0 +1,15 @@
+# Titles and descriptions of posts for search engines and shared links, by the
+# post's address. The page itself keeps its own title. They're here and not in
+# the posts because changing a post's file makes it say "Updated".
+fighting-fraud-on-ios-with-apple-devicecheck:
+  title: "Apple DeviceCheck and App Attest: Prevent Fraud on iOS"
+  description: "How Apple’s DeviceCheck and App Attest help protect iOS apps from fraud, with links to the full guide and a Swift sample project for app and server."
+effective-learning:
+  title: "How to Learn Effectively: 4 Principles I Follow"
+  description: "Four principles I follow when learning to solve coding problems or speak German: persistence, active practice, the 80/20 rule and honest feedback."
+geeky-macos-setup-for-productivity:
+  title: "macOS Setup for Developers: Productivity Apps and Shortcuts"
+  description: "My macOS setup as a developer: Raycast, shortcuts, window layout, clipboard history, disk cleanup, iTerm, Git aliases, VS Code, browser extensions and more."
+why-i-write-this-blog:
+  title: "Why I Write This Blog: A Short Introduction"
+  description: "Who I am, how I became an iOS developer, and why I write this blog: self-expression, a space of my own, learning and giving back to the community."
