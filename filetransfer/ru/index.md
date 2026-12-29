@@ -2,8 +2,8 @@
 layout: filetransfer
 lang: ru
 permalink: /filetransfer/ru/
-page_title: "FileTransfer: фото и файлы на устройства рядом"
-description: "Отправляйте фото, видео, файлы и текст напрямую между iPhone, iPad и Mac. Android и Windows подключаются через браузер. Без аккаунта и интернета."
+page_title: "FileTransfer: передача файлов с айфона на ПК, Android и Mac"
+description: "Передавайте фото, видео и файлы между iPhone, iPad и Mac без кабеля, аккаунта и интернета. Windows и Android подключаются через браузер в той же сети Wi-Fi."
 legal: "Правовая информация"
 t:
   h1: "Отправляйте фото и файлы на устройство рядом"

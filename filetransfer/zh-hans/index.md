@@ -2,8 +2,8 @@
 layout: filetransfer
 lang: zh-Hans
 permalink: /filetransfer/zh-hans/
-page_title: "FileTransfer：向附近的设备发送照片和文件"
-description: "在 iPhone、iPad 和 Mac 之间直接发送照片、视频、文件和文字。Android 和 Windows 可通过浏览器加入。无需账户，无需联网。"
+page_title: "FileTransfer：iPhone 传文件到电脑、安卓和 Mac"
+description: "在 iPhone、iPad 和 Mac 之间直接传照片、视频和文件，无需数据线、账户或互联网。Windows 电脑和安卓手机连接同一 Wi-Fi，用浏览器即可加入。"
 legal: "法律声明"
 t:
   h1: "把照片和文件发给身边的设备"

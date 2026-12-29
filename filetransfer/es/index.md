@@ -2,8 +2,8 @@
 layout: filetransfer
 lang: es
 permalink: /filetransfer/es/
-page_title: "FileTransfer: envía fotos y archivos a dispositivos cercanos"
-description: "Envía fotos, vídeos, archivos y texto directamente entre iPhone, iPad y Mac. Android y Windows se unen desde el navegador. Sin cuenta ni internet."
+page_title: "FileTransfer: pasar archivos de iPhone a PC, Android y Mac"
+description: "Pasa fotos, vídeos y archivos entre iPhone, iPad y Mac sin cable, cuenta ni internet. Windows y Android se unen desde el navegador en la misma red Wi-Fi."
 legal: "Aviso legal"
 t:
   h1: "Envía fotos y archivos al dispositivo que tienes al lado"
