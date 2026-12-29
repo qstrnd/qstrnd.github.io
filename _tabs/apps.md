@@ -18,7 +18,7 @@ t:
   play: "Play"
   pause: "Pause"
   private_title: "What you send stays between your devices"
-  private_text: "It goes straight from one device to the other and never passes through a server. Transfers between two apps are encrypted."
+  private_text: "It goes straight from one device to the other and never passes through a server. Transfers between two apps can be encrypted."
   privacy: "Privacy Policy"
   feedback_title: "Questions or feedback?"
   feedback_text: "Tell me what went wrong or what’s missing."

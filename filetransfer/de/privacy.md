@@ -6,7 +6,7 @@ title: "Datenschutzerklärung"
 page_title: "Datenschutzerklärung für FileTransfer"
 description: "Welche Daten die App FileTransfer verwendet, wer sie erhält und welche Rechte du nach der DSGVO hast."
 legal: "Impressum"
-updated: "Zuletzt aktualisiert: 28. Dezember 2026"
+updated: "Zuletzt aktualisiert: 29. Dezember 2026"
 ---
 Diese Datenschutzerklärung beschreibt, wie FileTransfer („wir“, „unser“ oder „uns“) deine Daten verwendet und schützt, wenn du die App FileTransfer nutzt.
 
@@ -35,7 +35,7 @@ Du kannst das jederzeit im Menü der App unter „Berechtigungen“ mit dem Scha
 
 ## 2. Teilen mit anderen Geräten
 
-Solange die App offen ist, sehen Geräte in der Nähe dein Emoji und deinen Namen. Ein verbundenes Gerät erhält, was du sendest, und behält es; es lässt sich nicht zurückholen. Übertragungen zwischen zwei Apps sind verschlüsselt.
+Solange die App offen ist, sehen Geräte in der Nähe dein Emoji und deinen Namen. Ein verbundenes Gerät erhält, was du sendest, und behält es; es lässt sich nicht zurückholen. Texte zwischen zwei Apps sind immer verschlüsselt, ebenso alles, was ohne gemeinsames WLAN gesendet wird. Fotos und Dateien über ein gemeinsames WLAN sind nur verschlüsselt, wenn auf einem der beiden Geräte im Menü ⋯ **Dateien verschlüsseln** eingeschaltet ist; anfangs ist es aus. Solange es aus ist, könnten andere in diesem WLAN sie mitlesen. Schalte es in Netzwerken ein, denen du nicht vertraust.
 
 Schaltest du den Browserzugriff ein, können andere in deinem WLAN mit deinem Code beitreten. Diese Verbindung ist **nicht verschlüsselt**; nutze sie nur in Netzwerken, denen du vertraust. Die App zeigt dir Browsertyp und Gerätename des Besuchs. Die Seite setzt ein Cookie, das nötig ist, um die Verbindung zu halten, bis der Browser geschlossen wird.
 

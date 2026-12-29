@@ -6,7 +6,7 @@ title: "Política de privacidad"
 page_title: "Política de privacidad de FileTransfer"
 description: "Qué datos usa la app FileTransfer, quién los recibe y qué derechos tienes según el RGPD."
 legal: "Aviso legal"
-updated: "Última actualización: 28 de diciembre de 2026"
+updated: "Última actualización: 29 de diciembre de 2026"
 ---
 Esta Política de privacidad explica cómo FileTransfer («nosotros» o «nuestro») usa y protege tu información cuando utilizas la app FileTransfer.
 
@@ -35,7 +35,7 @@ Puedes activarlo o desactivarlo en cualquier momento en el menú de la app, en �
 
 ## 2. Compartir con otros dispositivos
 
-Mientras la app está abierta, los dispositivos cercanos ven tu emoji y tu nombre. Un dispositivo conectado recibe lo que envías y lo conserva; no se puede recuperar. Las transferencias entre dos apps están cifradas.
+Mientras la app está abierta, los dispositivos cercanos ven tu emoji y tu nombre. Un dispositivo conectado recibe lo que envías y lo conserva; no se puede recuperar. Los textos entre dos apps siempre están cifrados, al igual que todo lo que se envía sin una red Wi-Fi compartida. Las fotos y los archivos enviados por una red Wi-Fi compartida solo se cifran si uno de los dos dispositivos tiene activado **Cifrar archivos** en el menú ⋯; al principio está desactivado. Mientras lo esté, otras personas de esa red podrían leerlos, así que actívalo en redes en las que no confíes.
 
 Si activas el acceso desde el navegador, otras personas de tu red Wi-Fi pueden unirse con tu código. Esta conexión **no está cifrada**: úsala solo en redes de confianza. La app te muestra el tipo de navegador y el nombre del dispositivo visitante. La página guarda una cookie, necesaria para mantener la conexión, hasta que se cierra el navegador.
 
