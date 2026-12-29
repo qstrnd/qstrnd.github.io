@@ -6,6 +6,9 @@ theme: jekyll-theme-chirpy
 # otherwise, the layout language will use the default value of 'en'.
 lang: en
 
+# The language and region in the sharing tags.
+locale: en_US
+
 # Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
 timezone: Europe/Berlin
 
@@ -26,6 +29,7 @@ social:
   email: a.iakovlev@pm.me
   links:
     - https://www.linkedin.com/in/qstrnd
+    - https://github.com/qstrnd
 
 # SEO Settings
 # Keywords for meta tags (comma-separated)
