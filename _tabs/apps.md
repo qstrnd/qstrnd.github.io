@@ -5,8 +5,10 @@ permalink: /filetransfer/
 title: My Apps
 icon: fas fa-mobile-screen-button
 order: 1
-page_title: "FileTransfer: send photos and files to nearby devices"
-description: "Send photos, videos, files and text directly between iPhone, iPad and Mac. Android and Windows join from the browser. No account, no internet."
+page_title: "FileTransfer: send files from iPhone to PC, Android and Mac"
+description: "Send photos, videos and files between iPhone, iPad and Mac with no cable, account or internet. Windows and Android join from the browser on the same Wi-Fi."
+# The app's card on the blog's home page.
+home_text: "Send photos, videos, files and text directly between iPhone, iPad and Mac. Android and Windows join from the browser. No account, no internet."
 legal: "Legal notice"
 t:
   h1: "Send photos and files to the device next to you"

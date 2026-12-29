@@ -2,8 +2,8 @@
 layout: filetransfer
 lang: ar
 permalink: /filetransfer/ar/
-page_title: "FileTransfer: أرسل الصور والملفات إلى الأجهزة القريبة"
-description: "أرسل الصور ومقاطع الفيديو والملفات والنصوص مباشرةً بين iPhone وiPad وMac. وتنضم أجهزة Android وWindows من المتصفح. بلا حساب ولا إنترنت."
+page_title: "FileTransfer: نقل الملفات من الآيفون إلى الكمبيوتر وأندرويد"
+description: "انقل الصور والفيديوهات والملفات بين iPhone وiPad وMac بدون كابل ولا حساب ولا إنترنت. وتنضم أجهزة Windows وAndroid من المتصفح على شبكة Wi-Fi نفسها."
 legal: "إشعار قانوني"
 t:
   h1: "أرسل الصور والملفات إلى الجهاز المجاور لك"

@@ -2,8 +2,8 @@
 layout: filetransfer
 lang: ko
 permalink: /filetransfer/ko/
-page_title: "FileTransfer: 가까운 기기로 사진과 파일 보내기"
-description: "iPhone, iPad, Mac 사이에서 사진, 비디오, 파일, 텍스트를 직접 보내세요. Android와 Windows는 브라우저로 참여합니다. 계정도 인터넷도 필요 없습니다."
+page_title: "FileTransfer: 아이폰 파일 전송, 윈도우 PC·안드로이드·Mac"
+description: "아이폰, 아이패드, Mac 사이에서 사진, 동영상, 파일을 케이블, 계정, 인터넷 없이 전송하세요. 윈도우와 안드로이드는 같은 Wi-Fi에서 브라우저로 참여합니다."
 legal: "법적 고지"
 t:
   h1: "옆에 있는 기기로 사진과 파일을 보내세요"

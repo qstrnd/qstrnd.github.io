@@ -9,11 +9,18 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 {% for l in site.data.filetransfer_languages %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ '/filetransfer/' | absolute_url }}{{ l.folder }}{{ rest }}">
 {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ '/filetransfer/' | absolute_url }}{{ rest }}">
-<meta property="og:title" content="{{ page.page_title }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+{% for l in site.data.filetransfer_languages %}<meta property="og:locale{% unless l.code == page.lang %}:alternate{% endunless %}" content="{{ l.locale }}">
+{% endfor %}<meta property="og:title" content="{{ page.page_title }}">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:image" content="{{ '/assets/filetransfer/share.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Send photos and files to the device next to you: FileTransfer on two iPhones">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/filetransfer/icon.webp">
 <link rel="stylesheet" href="/assets/filetransfer/style.css">
+{% if page.layout == 'filetransfer' %}{% include filetransfer-app-data.html %}{% endif %}
 </head>

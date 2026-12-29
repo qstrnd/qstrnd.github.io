@@ -2,8 +2,8 @@
 layout: filetransfer
 lang: ja
 permalink: /filetransfer/ja/
-page_title: "FileTransfer：近くのデバイスに写真やファイルを送信"
-description: "iPhone、iPad、Macの間で写真、ビデオ、ファイル、テキストを直接送れます。AndroidやWindowsはブラウザから参加。アカウントもインターネットも不要です。"
+page_title: "FileTransfer：iPhoneからPC・Android・Macへファイル転送"
+description: "iPhone、iPad、Macの間で写真、動画、ファイルを直接転送。ケーブルもアカウントもインターネットも不要です。WindowsやAndroidは同じWi-Fiのブラウザから参加できます。"
 legal: "運営者情報"
 t:
   h1: "写真やファイルを隣のデバイスへ"
